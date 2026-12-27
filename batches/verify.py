@@ -131,7 +131,7 @@ def verify(key,files,wd,output,cache,packages,exe,jobs):
     pins=SPEC['pins'] if cfg['mathlib'] else {}
     save(src/'lake-manifest.json',dict(packages=[dict(name=k,rev=v) for k,v in pins.items()]))
     lean,env,info=setup(key,cfg,src,exe,packages)
-    adapter=HERE.parent/'Replay19.lean' if cfg['version']=='4.19.0' else HERE/'Replay36.lean'
+    adapter=HERE/'Replay19.lean' if cfg['version']=='4.19.0' else HERE/'Replay36.lean'
     identity=hashed([info,FLAGS,digest(adapter.read_bytes())])
     objects=compile_all(src,files,lean,env,cache,output,jobs,identity)
     check_module_set(cfg,objects)
