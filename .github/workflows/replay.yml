@@ -1,0 +1,68 @@
+name: Replay public research versions
+run-name: "Phase 6 / ${{ inputs.priority }} / ${{ inputs.only || 'full tier' }}"
+on:
+  workflow_dispatch:
+    inputs:
+      priority:
+        type: choice
+        options: [S, A, B]
+        required: true
+        description: Maintenance priority
+      only:
+        description: Optional space-separated project keys from this priority
+        required: false
+        type: string
+permissions:
+  contents: read
+jobs:
+  select:
+    runs-on: ubuntu-24.04
+    outputs:
+      matrix: ${{ steps.plan.outputs.matrix }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - id: plan
+        env:
+          PRIORITY: ${{ inputs.priority }}
+          ONLY: ${{ inputs.only }}
+        run: |
+          sha256sum -c --quiet SHA256SUMS
+          python3 -I -B -X utf8 batches/select_jobs.py >> "$GITHUB_OUTPUT"
+  replay:
+    needs: select
+    runs-on: ubuntu-24.04
+    timeout-minutes: 180
+    strategy:
+      fail-fast: false
+      max-parallel: 13
+      matrix: ${{ fromJSON(needs.select.outputs.matrix) }}
+    name: "${{ matrix.group }} / Lean ${{ matrix.version }}"
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - name: Verify release files and install Lean
+        env:
+          VER: ${{ matrix.version }}
+        run: |
+          sha256sum -c --quiet SHA256SUMS
+          curl -fsSL --retry 3 "https://github.com/leanprover/lean4/releases/download/v$VER/lean-$VER-linux.tar.zst" -o "$RUNNER_TEMP/tool.tar.zst"
+          tar --zstd -xf "$RUNNER_TEMP/tool.tar.zst" -C "$RUNNER_TEMP"
+          echo "$RUNNER_TEMP/lean-$VER-linux/bin" >> "$GITHUB_PATH"
+      - name: Verify sources, compile from scratch, replay and test rejection
+        env:
+          GROUP: ${{ matrix.group }}
+          CASES: ${{ matrix.cases }}
+        run: |
+          read -ra cases <<< "$CASES"
+          python3 -I -B -X utf8 batches/verify.py "$GROUP" --only "${cases[@]}" --out runs/batch
+      - name: Archive batch
+        if: always()
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
+        with:
+          name: proofs-${{ matrix.group }}-${{ github.run_attempt }}
+          path: runs/batch
+          retention-days: 90
+          if-no-files-found: error

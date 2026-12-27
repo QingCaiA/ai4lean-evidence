@@ -1,5 +1,9 @@
 # AI4Lean Evidence · 五项验证试点
 
+[五项云端证据永久归档](https://doi.org/10.5281/zenodo.25683495) · [GitHub Release](https://github.com/QingCaiA/ai4lean-evidence/releases/tag/v1.0.0) · [第六阶段分批验证说明](batches/README.md) · [分批运行记录](https://github.com/QingCaiA/ai4lean-evidence/actions/workflows/replay.yml)
+
+五项试点下方的表格保留本地验收时的等级。第六阶段只对既有公开版本的指定 Lean 模块逐批复验。队列包含候选版本，通过状态以相应提交的运行回执为准。
+
 [命题与适用范围](CLAIMS.md)　·　[输入版本及源码清单](projects.json)　·　[审计入口](run.py)　·　[CI 配置](.github/workflows/evidence.yml)
 
 [查看 GitHub Actions](https://github.com/QingCaiA/ai4lean-evidence/actions/workflows/evidence.yml) · [本地试点记录](pilots.csv)

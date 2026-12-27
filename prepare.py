@@ -8,7 +8,7 @@ import shutil
 sys.path.insert(0,str(Path(__file__).resolve().parent))
 from build import PROJECTS, extract, require
 
-def prepare(dst,lake):
+def prepare(dst,lake,additional=()):
     require(not dst.exists(),'select an unused dependency directory')
     dst.mkdir(parents=True)
     extract('R04',PROJECTS['R04'],dst)
@@ -18,7 +18,7 @@ def prepare(dst,lake):
     tool=shutil.which(lake)
     require(tool,'Lake not installed')
     # Keep the job within hosted disk limits. Cache.get follows transitive imports.
-    modules=set()
+    modules=set(additional)
     for key,cfg in PROJECTS.items():
         if cfg['mathlib']:
             report=Path(__file__).resolve().parent/'receipts'/key/'kernel.json'
