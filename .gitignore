@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+runs/
+.lake/
+*.olean
+*.ilean
+deps/

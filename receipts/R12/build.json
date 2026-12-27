@@ -1,0 +1,38 @@
+{
+  "archive_sha256": "551b79b5afafb2b78e535a98488114c58a1910cae16d250be2fea8c776993daf",
+  "builder": "b05dc252e59d65d4b148a0eb79e79760813103015ec33b84570096d942acb6b4",
+  "built": "2026-12-27T09:27:01.970979+00:00",
+  "lean_sha256": "f567cc855e5f8006f65076bc813711d581edbae54f1d1d138462e7114351b532",
+  "lock": "0fb2597ea5d5f156fd7b68f2dc5547fdc000d772902bf2df37bb056302fe171f",
+  "modules": [
+    "Subtraction.Basic",
+    "Subtraction.Rigidity",
+    "Subtraction.SinkBasic",
+    "Subtraction.Wall",
+    "Subtraction.Exclusion",
+    "Subtraction.Sink",
+    "Subtraction.SinkRigidity",
+    "Subtraction.Spectrum",
+    "Subtraction.Simultaneous",
+    "Subtraction.Finite",
+    "Subtraction"
+  ],
+  "objects": {
+    "Audit": "7d7ed5aa6fe5cccb55036068bfee727622b8a3cffd4cd76c6c00853f2882ba7b",
+    "Subtraction": "5d8c228cb4e97bb5a2b810de4dba243bcff3daae8227d334e857265c22f80f9a",
+    "Subtraction.Basic": "92c54f1ff1fd99e04ebddc46e45b1130071d8926c20b17a53168979942b6abe2",
+    "Subtraction.Exclusion": "d632005c0c078d27a607590b99aa66142b99770484e45449e968a7b5e6dcc338",
+    "Subtraction.Finite": "e1d40ccea72521c5244feaaccfcb02f34a5679abfa4f81b1fd832d96e66cf87f",
+    "Subtraction.Rigidity": "166e48e92f5c2948ea0a714092853195c0b53281ef44a8dea054d0ee651e4ca0",
+    "Subtraction.Simultaneous": "8570ff5bb25a52ad7b18c9f9d3bef51f27999d5e196ec9a7007a0bf439d5daae",
+    "Subtraction.Sink": "9f8392ce9729a6c1884fdb5deeed16b3698b78de9b9acf60e174e8e68b82beb9",
+    "Subtraction.SinkBasic": "e5e10f6b5b8f374129c58608732c8363ed2e40fd505779bdfcb3845b52bb1ee7",
+    "Subtraction.SinkRigidity": "5ac122aef04613d2cc9aef4a90641334a39877c8e8fb9708a1e7ef72f5484792",
+    "Subtraction.Spectrum": "dec59c88726ed2bdb2e4d0a90ab5e026877db346b9cf22f78e73af6600163eeb",
+    "Subtraction.Wall": "252ad1ec0e2d06b41a52a75684343f7499d817aa1d860b00163fbf233ced234e"
+  },
+  "pins": {},
+  "project": "R12",
+  "start": "2026-12-27T09:25:55.874171+00:00",
+  "version": "Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)"
+}

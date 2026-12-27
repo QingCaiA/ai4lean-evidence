@@ -1,0 +1,20 @@
+$ lean.exe -j2 -s65536 -DwarningAsError=true -o Hole.olean Hole.lean
+Hole.lean:1:8: error: declaration uses 'sorry'
+
+exit 1
+$ lean.exe -j2 -s65536 -DwarningAsError=true -o Mismatch.olean Mismatch.lean
+Mismatch.lean:2:19: error: type mismatch
+  other
+has type
+  True : Prop
+but is expected to have type
+  False : Prop
+
+exit 1
+$ lean.exe -j2 -s65536 -DwarningAsError=true -o Injected.olean Injected.lean
+
+exit 0
+$ lean.exe -j2 -s65536 -DwarningAsError=true --run <PROJECT>/Replay19.lean Injected
+uncaught exception: project axiom: extraPremise
+
+exit 1

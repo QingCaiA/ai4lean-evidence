@@ -1,0 +1,71 @@
+[
+ {
+  "project": "R04",
+  "stage": "history-recovered",
+  "evidence": "R04-recovered.json",
+  "observed_grade": "E2",
+  "at": "2026-12-12T10:54:43+08:00",
+  "recovered_on": "2026-12-27",
+  "limit": "提交前输出，未绑定全部文件摘要，非原包内容。"
+ },
+ {
+  "project": "R04",
+  "stage": "new-run",
+  "commit": "878d47af0d26f4d7f4029846621f3a3d39349b83",
+  "doi": "10.5281/zenodo.25112835",
+  "previous": "E1",
+  "observed_grade": "E3",
+  "at": "2026-12-27T09:25:55.620024+00:00",
+  "evidence": "receipts/R04/result.json",
+  "sha256": "9edfaf4f6a529b1185f593640a917f66485044a3816657e8e30d463889a96a63",
+  "title": "三维锚积的结合律"
+ },
+ {
+  "project": "R05",
+  "stage": "new-run",
+  "commit": "8c5bc2e6ea3e9b0156768c5742e99b9ceda9fa64",
+  "doi": "10.5281/zenodo.25112845",
+  "previous": "E3",
+  "observed_grade": "E3",
+  "at": "2026-12-27T09:22:53.997822+00:00",
+  "evidence": "receipts/R05/result.json",
+  "sha256": "1e7ceaf06685501a84ead1a758feebe2830655f144098ab0758ea84dca4a6b81",
+  "title": "Gallai 六色分布阈值"
+ },
+ {
+  "project": "R12",
+  "stage": "new-run",
+  "commit": "a4619c458ac35ff9f26ca593a02178d6ce481a60",
+  "doi": "10.5281/zenodo.25115859",
+  "previous": "E2",
+  "observed_grade": "E3",
+  "at": "2026-12-27T09:27:49.102542+00:00",
+  "evidence": "receipts/R12/result.json",
+  "sha256": "baff201064031ddf2023f52c88032a7dc1f1e15fbcdfef2ac7c1f67619105ec7",
+  "title": "减法博弈的胜负周期与 Sprague–Grundy 周期"
+ },
+ {
+  "project": "R27",
+  "stage": "new-run",
+  "commit": "f1f600d2068642ab07b578e3c26c176befe33749",
+  "doi": "10.5281/zenodo.25124858",
+  "previous": "E3",
+  "observed_grade": "E3",
+  "at": "2026-12-27T09:24:39.266123+00:00",
+  "evidence": "receipts/R27/result.json",
+  "sha256": "03ec104585c6349b23b69ced8d24722b3da8608b8e4acdc5840a07dd9dff4537",
+  "title": "彩虹环与含环伪森林的颜色配额阈值"
+ },
+ {
+  "project": "R73",
+  "stage": "new-run",
+  "commit": "5bb3c7e4faf4904b1ee50567be28daf5ca408b02",
+  "doi": "10.5281/zenodo.25656486",
+  "previous": "E3",
+  "observed_grade": "E3",
+  "at": "2026-12-27T09:30:22.338452+00:00",
+  "evidence": "receipts/R73/result.json",
+  "sha256": "4886c517b80a1f7bd617a37f9c63b01f7342bee1e0001d5d29a06bddaa7ee391",
+  "title": "一般图的逐片彩虹三角形打包 · 第二版"
+ }
+]

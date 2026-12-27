@@ -1,0 +1,646 @@
+$ lean.exe -j2 -s65536 -DwarningAsError=true -o Pack/Basic.olean Pack/Basic.lean
+
+exit 0
+$ lean.exe -j2 -s65536 -DwarningAsError=true -o Pack/Exchange.olean Pack/Exchange.lean
+
+exit 0
+$ lean.exe -j2 -s65536 -DwarningAsError=true -o Pack/Holes.olean Pack/Holes.lean
+
+exit 0
+$ lean.exe -j2 -s65536 -DwarningAsError=true -o Pack/Sharp.olean Pack/Sharp.lean
+
+exit 0
+$ lean.exe -j2 -s65536 -DwarningAsError=true -o Pack/Stars.olean Pack/Stars.lean
+
+exit 0
+$ lean.exe -j2 -s65536 -DwarningAsError=true -o Pack/Cross.olean Pack/Cross.lean
+
+exit 0
+$ lean.exe -j2 -s65536 -DwarningAsError=true -o Pack/Deletion.olean Pack/Deletion.lean
+
+exit 0
+$ lean.exe -j2 -s65536 -DwarningAsError=true -o Pack/Four.olean Pack/Four.lean
+
+exit 0
+$ lean.exe -j2 -s65536 -DwarningAsError=true -o Pack/Capacity.olean Pack/Capacity.lean
+
+exit 0
+$ lean.exe -j2 -s65536 -DwarningAsError=true -o Pack/Tight.olean Pack/Tight.lean
+
+exit 0
+$ lean.exe -j2 -s65536 -DwarningAsError=true -o Pack/Defect.olean Pack/Defect.lean
+
+exit 0
+$ lean.exe -j2 -s65536 -DwarningAsError=true -o Pack/Columns.olean Pack/Columns.lean
+
+exit 0
+$ lean.exe -j2 -s65536 -DwarningAsError=true -o Pack/Pairs.olean Pack/Pairs.lean
+
+exit 0
+$ lean.exe -j2 -s65536 -DwarningAsError=true -o Pack/Pivot.olean Pack/Pivot.lean
+
+exit 0
+$ lean.exe -j2 -s65536 -DwarningAsError=true -o Pack/Total.olean Pack/Total.lean
+
+exit 0
+$ lean.exe -j2 -s65536 -DwarningAsError=true -o Pack/Charge.olean Pack/Charge.lean
+
+exit 0
+$ lean.exe -j2 -s65536 -DwarningAsError=true -o Pack/Links.olean Pack/Links.lean
+
+exit 0
+$ lean.exe -j2 -s65536 -DwarningAsError=true -o Pack/Minimum.olean Pack/Minimum.lean
+
+exit 0
+$ lean.exe -j2 -s65536 -DwarningAsError=true -o Pack/Cost.olean Pack/Cost.lean
+
+exit 0
+$ lean.exe -j2 -s65536 -DwarningAsError=true -o Pack/Envelope.olean Pack/Envelope.lean
+
+exit 0
+$ lean.exe -j2 -s65536 -DwarningAsError=true -o Pack/Main.olean Pack/Main.lean
+
+exit 0
+$ lean.exe -j2 -s65536 -DwarningAsError=true -o Pack/Packing.olean Pack/Packing.lean
+
+exit 0
+$ lean.exe -j2 -s65536 -DwarningAsError=true -o Pack/Remainder.olean Pack/Remainder.lean
+
+exit 0
+$ lean.exe -j2 -s65536 -DwarningAsError=true -o Pack/Clique.olean Pack/Clique.lean
+
+exit 0
+$ lean.exe -j2 -s65536 -DwarningAsError=true -o Pack/SingleBlock.olean Pack/SingleBlock.lean
+
+exit 0
+$ lean.exe -j2 -s65536 -DwarningAsError=true -o Pack/Six.olean Pack/Six.lean
+
+exit 0
+$ lean.exe -j2 -s65536 -DwarningAsError=true -o Pack/Stability.olean Pack/Stability.lean
+
+exit 0
+$ lean.exe -j2 -s65536 -DwarningAsError=true -o Pack/Tent.olean Pack/Tent.lean
+
+exit 0
+$ lean.exe -j2 -s65536 -DwarningAsError=true -o Pack/Block.olean Pack/Block.lean
+
+exit 0
+$ lean.exe -j2 -s65536 -DwarningAsError=true -o Pack/Near.olean Pack/Near.lean
+
+exit 0
+$ lean.exe -j2 -s65536 -DwarningAsError=true -o Pack/Dense.olean Pack/Dense.lean
+
+exit 0
+$ lean.exe -j2 -s65536 -DwarningAsError=true -o Pack/Signed.olean Pack/Signed.lean
+
+exit 0
+$ lean.exe -j2 -s65536 -DwarningAsError=true -o Pack/Exact.olean Pack/Exact.lean
+
+exit 0
+$ lean.exe -j2 -s65536 -DwarningAsError=true -o Pack/Transition.olean Pack/Transition.lean
+
+exit 0
+$ lean.exe -j2 -s65536 -DwarningAsError=true -o Pack/Rigidity.olean Pack/Rigidity.lean
+
+exit 0
+$ lean.exe -j2 -s65536 -DwarningAsError=true -o Pack/General.olean Pack/General.lean
+
+exit 0
+$ lean.exe -j2 -s65536 -DwarningAsError=true -o Pack/Statement.olean Pack/Statement.lean
+
+exit 0
+$ lean.exe -j2 -s65536 -DwarningAsError=true -o Pack/Reading.olean Pack/Reading.lean
+
+exit 0
+$ lean.exe -j2 -s65536 -DwarningAsError=true -o Pack.olean Pack.lean
+
+exit 0
+$ lean.exe -j2 -s65536 -DwarningAsError=true -o Audit.olean Audit.lean
+Pack.distinct.{u_1} {V : Type u_1} (G : Pack.Graph V) {x y : V} (h : G.adj x y) : x ≠ y
+'Pack.distinct' does not depend on any axioms
+Pack.mem_colors.{u_1} {V : Type u_1} [LinearOrder V] (G : Pack.Graph V) {S : Finset V} {c : ℕ} :
+  c ∈ Pack.colors G S ↔ ∃ x ∈ S, ∃ y ∈ S, G.adj x y ∧ G.col x y = c
+'Pack.mem_colors' depends on axioms: [propext, Classical.choice, Quot.sound]
+Pack.block_bound.{u_1} {V : Type u_1} [LinearOrder V] (G : Pack.Graph V) {U S H : Finset V} {k : ℕ} {a b c : V}
+  (A : V → Finset V) (p : Pack.Packing G S k H) (su : U ⊆ S) (dis : Disjoint U (insert a (insert b (insert c H))))
+  (opt : Pack.Best G S U (insert a (insert b (insert c H))) (k + 1)) (sa : a ∈ S) (sb : b ∈ S) (sc : c ∈ S) (na : a ∉ H)
+  (nb : b ∉ H) (nc : c ∉ H) (t : Pack.Tri G a b c) (row : ∀ x ∈ U, ∀ u ∈ A x, ∀ v ∈ A x, G.adj u v → Pack.Tri G x u v)
+  (pair : ∀ x ∈ U, ∀ y ∈ U, G.adj x y → ∀ v ∈ A x, v ∈ A y → Pack.Tri G x y v) :
+  (Pack.colSet A U a).card + (Pack.colSet A U b).card + (Pack.colSet A U c).card ≤
+    U.card + (Pack.gap G U a).card + (Pack.gap G U b).card + (Pack.gap G U c).card + 6
+'Pack.block_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Pack.blocks_sum.{u_1} {V : Type u_1} [LinearOrder V] (G : Pack.Graph V) {U S H : Finset V} {k : ℕ} (A : V → Finset V)
+  (p : Pack.Packing G S k H) (su : U ⊆ S) (dis : Disjoint U H) (opt : Pack.Best G S U H k)
+  (row : ∀ x ∈ U, ∀ u ∈ A x, ∀ v ∈ A x, G.adj u v → Pack.Tri G x u v)
+  (pair : ∀ x ∈ U, ∀ y ∈ U, G.adj x y → ∀ v ∈ A x, v ∈ A y → Pack.Tri G x y v) :
+  ∑ a ∈ H, (Pack.colSet A U a).card ≤ k * (U.card + 6) + ∑ a ∈ H, (Pack.gap G U a).card
+'Pack.blocks_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+Pack.capacity.{u_1} {V : Type u_1} [LinearOrder V] (G : Pack.Graph V) {S W H : Finset V} {v : V} {k : ℕ} {t : ℤ}
+  {I : Finset ℕ} (hn : ¬Pack.Has G S (k + 1)) (hv : v ∈ S) (hw : W ⊆ S) (hp : Pack.Packing G S k H) (nv : v ∉ H)
+  (nw : ¬H ⊆ W) (hi : ∀ y ∈ S, G.adj v y → y ∉ W → G.col v y ∈ I) (hs : t ≤ 2 * ↑k + 4)
+  (hl : ∀ x ∈ S, t ≤ 2 * (Pack.score G S - Pack.score G (S.erase x))) :
+  2 * (↑(Pack.fresh G W v \ I).card - ↑(Pack.gap G S v).card) ≤ 8 * ↑k + 4 - t
+'Pack.capacity' depends on axioms: [propext, Classical.choice, Quot.sound]
+Pack.three_rows.{u_1} {V : Type u_1} [LinearOrder V] (G : Pack.Graph V) {S : Finset V} {k : ℕ} {a b c : V} {t : ℤ}
+  (hn : ¬Pack.Has G S (k + 1)) (ha : a ∈ S) (hb : b ∈ S) (hc : c ∈ S) (ht : Pack.Tri G a b c)
+  (packs : ∀ v ∈ S, Pack.Has G (S.erase v) k) (hs : t ≤ 2 * ↑k + 4)
+  (hl : ∀ x ∈ S, t ≤ 2 * (Pack.score G S - Pack.score G (S.erase x))) :
+  2 * Pack.score G S ≤ 2 * Pack.score G (S \ {a, b, c}) + 6 + 3 * (8 * ↑k + 4 - t)
+'Pack.three_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+Pack.charge.{u_1} {V : Type u_1} [LinearOrder V] (G : Pack.Graph V) {S W : Finset V} {a b c : V} {r : ℕ} (ha : a ∈ S)
+  (hb : b ∈ S) (hc : c ∈ S) (ht : Pack.Tri G a b c) (h₁ : G.col a b ∉ Pack.colors G (S.erase a))
+  (h₂ : ↑r < Pack.inside G S a → G.col a c ∉ Pack.colors G (S.erase a)) (hw : W = S \ {a, b, c}) (I : Finset ℕ)
+  (hi : I = {G.col a b, G.col a c, G.col b c}) :
+  Pack.score G S ≤
+    (Pack.score G W + Pack.inside G S a + if ↑r < Pack.inside G S a then 1 else 2) +
+        (↑(Pack.fresh G W b \ I).card - ↑(Pack.gap G S b).card) +
+      (↑(Pack.fresh G W c \ I).card - ↑(Pack.gap G S c).card)
+'Pack.charge' depends on axioms: [propext, Classical.choice, Quot.sound]
+Pack.clique_count {p n : ℕ} (hp : 1 ≤ p) (hn : p ≤ n) :
+  (Pack.colors (Pack.cliqueGraph p) (Finset.range n)).card = p.choose 2 + (n - p)
+'Pack.clique_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+Pack.clique_obstruction {m n : ℕ} (hm : 1 ≤ m) (hn : 3 * m - 1 ≤ n) :
+  ∃ (G : Pack.Graph ℕ),
+    Pack.Complete G (Finset.range n) ∧
+      ¬Pack.Has G (Finset.range n) m ∧
+        (Pack.colors G (Finset.range n)).card = (3 * m - 1).choose 2 + (n - (3 * m - 1)) ∧
+          ↑(Pack.colors G (Finset.range n)).card - (↑m * ↑n - ↑((m + 1).choose 2)) = (↑m - 1) * (5 * ↑m - 2 - ↑n)
+'Pack.clique_obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+Pack.columns.{u_1} {V : Type u_1} [LinearOrder V] (G : Pack.Graph V) {S U H : Finset V} {k r : ℕ}
+  (hp : Pack.Packing G S k H) (hn : ¬Pack.Has G S (k + 1)) (hus : U ⊆ S) (dis : Disjoint U H)
+  (hi : ∀ I ⊆ U, Pack.Indep G I → I.card ≤ r) (A : V → Finset V)
+  (ht : ∀ x ∈ U, ∀ y ∈ U, G.adj x y → ∀ a ∈ A x, a ∈ A y → Pack.Tri G x y a) :
+  ∑ x ∈ U, (A x ∩ H).card ≤ k * (U.card + 2 * (r + 2))
+'Pack.columns' depends on axioms: [propext, Classical.choice, Quot.sound]
+Pack.columns_strong.{u_1} {V : Type u_1} [LinearOrder V] (G : Pack.Graph V) {S U H : Finset V} {k r : ℕ}
+  (hp : Pack.Packing G S k H) (hn : ¬Pack.Has G S (k + 1)) (hus : U ⊆ S) (dis : Disjoint U H)
+  (hi : ∀ I ⊆ U, Pack.Indep G I → I.card ≤ r) (hsize : r + 6 ≤ U.card) (A : V → Finset V)
+  (ht : ∀ x ∈ U, ∀ y ∈ U, G.adj x y → ∀ a ∈ A x, a ∈ A y → Pack.Tri G x y a) :
+  ∑ x ∈ U, (A x ∩ H).card ≤ k * (U.card + 2 * r)
+'Pack.columns_strong' depends on axioms: [propext, Classical.choice, Quot.sound]
+Pack.columns_max.{u_1} {V : Type u_1} [LinearOrder V] (G : Pack.Graph V) {S U H : Finset V} {k r : ℕ}
+  (hp : Pack.Packing G S k H) (hn : ¬Pack.Has G S (k + 1)) (hus : U ⊆ S) (dis : Disjoint U H)
+  (hi : ∀ I ⊆ U, Pack.Indep G I → I.card ≤ r) (A : V → Finset V)
+  (ht : ∀ x ∈ U, ∀ y ∈ U, G.adj x y → ∀ a ∈ A x, a ∈ A y → Pack.Tri G x y a) :
+  ∑ x ∈ U, (A x ∩ H).card ≤ k * max (U.card + 2 * r) (3 * (r + 2))
+'Pack.columns_max' depends on axioms: [propext, Classical.choice, Quot.sound]
+Pack.row_limit.{u_1} {V : Type u_1} [LinearOrder V] (G : Pack.Graph V) {S W H : Finset V} {v : V} {k r : ℕ} {t : ℤ}
+  (hn : ¬Pack.Has G S (k + 1)) (hr : Pack.Width G S r) (hv : v ∈ S) (hp : Pack.Packing G S k H) (nv : v ∉ H)
+  (hw : W ⊆ S) (nw : ¬H ⊆ W) {I : Finset ℕ} (hi : ∀ y ∈ S, G.adj v y → y ∉ W → G.col v y ∈ I)
+  (hl : ∀ x ∈ S, t ≤ Pack.inside G S x) : ↑(Pack.fresh G W v \ I).card - ↑(Pack.gap G S v).card ≤ Pack.rowLimit k r t
+'Pack.row_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+Pack.pivot_cost.{u_1} {V : Type u_1} [LinearOrder V] (G : Pack.Graph V) {S : Finset V} {a : V} {k r : ℕ}
+  (hn : ¬Pack.Has G S (k + 1)) (hr : Pack.Width G S r) (ha : a ∈ S)
+  (hl : ∀ x ∈ S, Pack.inside G S a ≤ Pack.inside G S x) (low : 2 ≤ Pack.inside G S a)
+  (packs : ∀ v ∈ S, Pack.Has G (S.erase v) k) :
+  ∃ b ∈ S,
+    ∃ c ∈ S,
+      Pack.Tri G a b c ∧
+        Pack.score G S - Pack.score G (S \ {a, b, c}) ≤
+          (Pack.inside G S a + if ↑r < Pack.inside G S a then 1 else 2) + 2 * Pack.rowLimit k r (Pack.inside G S a)
+'Pack.pivot_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+Pack.fresh_join.{u_1} {V : Type u_1} [LinearOrder V] (G : Pack.Graph V) {W : Finset V} {v x y : V} (hx : x ∈ W)
+  (hy : y ∈ W) (ax : G.adj v x) (ay : G.adj v y) (cx : G.col v x ∉ Pack.colors G W) (cy : G.col v y ∉ Pack.colors G W)
+  (ne : G.col v x ≠ G.col v y) (a : G.adj x y) : Pack.Tri G v x y
+'Pack.fresh_join' depends on axioms: [propext, Classical.choice, Quot.sound]
+Pack.cross.{u_1} {V : Type u_1} [LinearOrder V] (G : Pack.Graph V) {S W H : Finset V} {v x : V} {k : ℕ} {X L : Finset V}
+  {u : V} (hp : Pack.Packing G S k H) (hn : ¬Pack.Has G S (k + 1)) (hv : v ∈ S) (hvh : v ∉ H) (hw : W ⊆ S)
+  (hX : Pack.Star G W v X) (closed : ∀ a ∈ X, ∀ y ∈ S, G.adj v y → G.col v y = G.col v a → y ∈ W) (hx : x ∈ X)
+  (hu : u ∈ X) (nx : x ∉ H) (nu : u ∉ H) (ne : x ≠ u) (hL : Pack.Star G (S.erase x) x L) :
+  L.card + X.card ≤ 4 * k + (Pack.gap G S v).card + (Pack.gap G S u).card + 2
+'Pack.cross' depends on axioms: [propext, Classical.choice, Quot.sound]
+Pack.quiet_sub.{u_1} {V : Type u_1} (G : Pack.Graph V) {S W : Finset V} (hn : Pack.Quiet G S) (sub : W ⊆ S) :
+  Pack.Quiet G W
+'Pack.quiet_sub' depends on axioms: [propext, Quot.sound]
+Pack.independent_gap.{u_1} {V : Type u_1} [LinearOrder V] (G : Pack.Graph V) {S : Finset V} {x : V} {X : Finset V}
+  (sub : X ⊆ S) (hi : Pack.Indep G X) (hx : x ∈ X) : X.card ≤ (Pack.gap G S x).card + 1
+'Pack.independent_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+Pack.local_defect.{u_1} {V : Type u_1} [LinearOrder V] (G : Pack.Graph V) {S : Finset V} {v : V} (hn : Pack.Quiet G S)
+  (hv : v ∈ S) : ↑(Pack.gap G S v).card + Pack.score G S ≤ ↑S.card - 1
+'Pack.local_defect' depends on axioms: [propext, Classical.choice, Quot.sound]
+Pack.single_holes.{u_1} {V : Type u_1} [LinearOrder V] (G : Pack.Graph V) {S : Finset V} {r : ℕ} (hn : Pack.Quiet G S)
+  (hd : ↑S.card - 1 - Pack.score G S ≤ ↑r) : (Pack.holes G S).card ≤ r * (r + 1)
+'Pack.single_holes' depends on axioms: [propext, Classical.choice, Quot.sound]
+Pack.single.{u_1} {V : Type u_1} [LinearOrder V] (G : Pack.Graph V) {S : Finset V} (h : S.Nonempty)
+  (hn : ¬∃ a ∈ S, ∃ b ∈ S, ∃ c ∈ S, Pack.Tri G a b c) : Pack.score G S ≤ ↑S.card - 1
+'Pack.single' depends on axioms: [propext, Classical.choice, Quot.sound]
+Pack.triangle_cost.{u_1} {V : Type u_1} [LinearOrder V] (G : Pack.Graph V) {S : Finset V} {a b c : V} (ha : a ∈ S)
+  (hb : b ∈ S) (hc : c ∈ S) (ht : Pack.Tri G a b c) (W : Finset V) (hw : W = S \ {a, b, c}) (I : Finset ℕ)
+  (hi' : I = {G.col a b, G.col a c, G.col b c}) :
+  Pack.score G S ≤
+    Pack.score G W + 3 + (↑(Pack.fresh G W a \ I).card - ↑(Pack.gap G S a).card) +
+        (↑(Pack.fresh G W b \ I).card - ↑(Pack.gap G S b).card) +
+      (↑(Pack.fresh G W c \ I).card - ↑(Pack.gap G S c).card)
+'Pack.triangle_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+Pack.triple_minimum.{u_1} {V : Type u_1} [LinearOrder V] (G : Pack.Graph V) {S H : Finset V} {k : ℕ} {t : ℤ}
+  (hg : Pack.Complete G S) (hp : Pack.Packing G S k H) (hn : ¬Pack.Has G S (k + 1)) (hs : 3 * k + 3 ≤ S.card)
+  (hl : ∀ x ∈ S, t ≤ Pack.inside G S x) : 3 * t ≤ 7 * ↑k + 3
+'Pack.triple_minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+Pack.dense_minimum.{u_1} {V : Type u_1} [LinearOrder V] (G : Pack.Graph V) {S H : Finset V} {k : ℕ} {t : ℤ}
+  (hg : Pack.Complete G S) (hp : Pack.Packing G S k H) (hn : ¬Pack.Has G S (k + 1)) (hk : 1 ≤ k)
+  (hs : 3 * k + 3 ≤ S.card) (ex : 7 ≤ S.card) (hl : ∀ x ∈ S, t ≤ Pack.inside G S x) :
+  t ≤ ↑k + 1 + if S.card + 1 < Pack.turn k then 2 * (↑k - 1) else if S.card < Pack.turn k then ↑k - 1 else 0
+'Pack.dense_minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+Pack.dense_triangle.{u_1} {V : Type u_1} [LinearOrder V] (G : Pack.Graph V) {S : Finset V} {k : ℕ}
+  (hg : Pack.Complete G S) (hn : ¬Pack.Has G S (k + 1)) (hk : 1 ≤ k) (hs : 3 * k + 3 ≤ S.card) (ex : 7 ≤ S.card)
+  (packs : ∀ v ∈ S, Pack.Has G (S.erase v) k) (hl : ∀ v ∈ S, 2 ≤ Pack.inside G S v) :
+  ∃ a ∈ S,
+    ∃ b ∈ S,
+      ∃ c ∈ S,
+        Pack.Tri G a b c ∧
+          Pack.score G S - Pack.score G (S \ {a, b, c}) ≤
+            7 * ↑k + 2 + if S.card + 1 < Pack.turn k then 2 * (↑k - 1) else if S.card < Pack.turn k then ↑k - 1 else 0
+'Pack.dense_triangle' depends on axioms: [propext, Classical.choice, Quot.sound]
+Pack.tiny_bound.{u_1} {V : Type u_1} [LinearOrder V] (G : Pack.Graph V) {S : Finset V} {k : ℕ} (hk : 1 ≤ k)
+  (hs : S.card ≤ 3 * k + 2) : 2 * Pack.score G S ≤ Pack.tent k S.card
+'Pack.tiny_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Pack.cap_zero (r n : ℕ) : Pack.cap r 0 n = 2 * ↑n - 2
+'Pack.cap_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+Pack.cap_empty (r k : ℕ) (hk : 1 ≤ k) : 0 ≤ Pack.cap r k 0
+'Pack.cap_empty' depends on axioms: [propext, Classical.choice, Quot.sound]
+Pack.cap_light (r k n : ℕ) (h : 1 ≤ n) : Pack.cap r k (n - 1) + 2 ≤ Pack.cap r k n
+'Pack.cap_light' depends on axioms: [propext, Classical.choice, Quot.sound]
+Pack.cap_drop (r k n : ℕ) (hk : 1 ≤ k) (h : 1 ≤ n) : Pack.cap r (k - 1) (n - 1) + 2 * (↑n - 1) ≤ Pack.cap r k n
+'Pack.cap_drop' depends on axioms: [propext, Classical.choice, Quot.sound]
+Pack.cap_triple (r k n : ℕ) (hk : 1 ≤ k) (h : 3 ≤ n) :
+  Pack.cap r (k - 1) (n - 3) +
+      2 * (↑(max n (Pack.cut r k)) + 2 * ↑k - 1 + if n + 1 < Pack.cut r k then 2 * (↑k - 1) else 0) ≤
+    Pack.cap r k n
+'Pack.cap_triple' depends on axioms: [propext, Classical.choice, Quot.sound]
+Pack.cap_large (r k n : ℕ) (h : Pack.cut r k ≤ n) : Pack.cap r k n = 2 * (↑k + 1) * ↑n - (↑k + 1) * (↑k + 2)
+'Pack.cap_large' depends on axioms: [propext, Quot.sound]
+Pack.pay_pivot {t : ℤ} {r k n : ℕ} (hk : 1 ≤ k) (hr : 1 ≤ r) (low : 2 ≤ t) (co : t ≤ 3 * ↑k + 1)
+  (hd : Pack.cut r k ≤ n + 1 → t ≤ 2 * ↑k + 2 ∧ (2 ≤ k → r ≤ k + 1 → t ≤ ↑k + ↑r)) :
+  (t + if ↑r < t then 1 else 2) + 2 * Pack.rowLimit k r t ≤
+    ↑(Pack.cut r k) + 2 * ↑k - 1 + if n + 1 < Pack.cut r k then 2 * (↑k - 1) else 0
+'Pack.pay_pivot' depends on axioms: [propext, Classical.choice, Quot.sound]
+Pack.complete_bound.{u_1} {V : Type u_1} [LinearOrder V] (G : Pack.Graph V) {S : Finset V} {k : ℕ}
+  (hg : Pack.Complete G S) (ne : S.Nonempty) (hn : ¬Pack.Has G S (k + 1)) : 2 * Pack.score G S ≤ Pack.tent k S.card
+'Pack.complete_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Pack.two_lines {k n : ℕ} (hs : 3 * (k + 1) ≤ n + 1) : Pack.tent k n = 2 * Pack.optimum (k + 1) n
+'Pack.two_lines' depends on axioms: [propext, Classical.choice, Quot.sound]
+Pack.optimum_upper.{u_1} {V : Type u_1} [LinearOrder V] (G : Pack.Graph V) {S : Finset V} {m : ℕ} (hm : 1 ≤ m)
+  (hg : Pack.Complete G S) (hn : ¬Pack.Has G S m) : ↑(Pack.colors G S).card ≤ Pack.optimum m S.card
+'Pack.optimum_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+Pack.optimum_attained (m n : ℕ) (hm : 1 ≤ m) :
+  ∃ (F : Pack.Graph ℕ),
+    Pack.Complete F (Finset.range n) ∧
+      ¬Pack.Has F (Finset.range n) m ∧ ↑(Pack.colors F (Finset.range n)).card = Pack.optimum m n
+'Pack.optimum_attained' depends on axioms: [propext, Classical.choice, Quot.sound]
+Pack.exchange.{u_1} {V : Type u_1} [LinearOrder V] (G : Pack.Graph V) {S H A B : Finset V} {k : ℕ} {v x u : V}
+  (hp : Pack.Packing G S k H) (hn : ¬Pack.Has G S (k + 1)) (hv : v ∈ S) (hx : x ∈ S) (hu : u ∈ S) (hvh : v ∉ H)
+  (hxh : x ∉ H) (huh : u ∉ H) (hvx : v ≠ x) (_hvu : v ≠ u) (hxu : x ≠ u)
+  (ha : ∀ a ∈ A, ∀ b ∈ A, G.adj a b → Pack.Tri G x a b) (hb : ∀ a ∈ B, Pack.Tri G v u a) :
+  (A ∩ H).card + (B ∩ H).card ≤ 4 * k
+'Pack.exchange' depends on axioms: [propext, Quot.sound]
+Pack.four_rows.{u_1} {V : Type u_1} [LinearOrder V] (G : Pack.Graph V) {S H A B C D : Finset V} {k : ℕ} {x y z w : V}
+  (hp : Pack.Packing G S k H) (hn : ¬Pack.Has G S (k + 1)) (hx : x ∈ S) (hy : y ∈ S) (hz : z ∈ S) (hw : w ∈ S)
+  (nx : x ∉ H) (ny : y ∉ H) (nz : z ∉ H) (nw : w ∉ H) (xz : x ≠ z) (xw : x ≠ w) (yz : y ≠ z) (yw : y ≠ w)
+  (ha : ∀ a ∈ A, ∀ b ∈ A, G.adj a b → Pack.Tri G x a b) (hb : ∀ a ∈ B, ∀ b ∈ B, G.adj a b → Pack.Tri G y a b)
+  (hc : ∀ a ∈ C, ∀ b ∈ C, G.adj a b → Pack.Tri G z a b) (hd : ∀ a ∈ D, ∀ b ∈ D, G.adj a b → Pack.Tri G w a b)
+  (hab : ∀ t ∈ A, t ∈ B → Pack.Tri G x y t) (hcd : ∀ t ∈ C, t ∈ D → Pack.Tri G z w t) :
+  (A ∩ H).card + (B ∩ H).card + (C ∩ H).card + (D ∩ H).card ≤ 8 * k
+'Pack.four_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+Pack.general_bound.{u_1} {V : Type u_1} [LinearOrder V] (G : Pack.Graph V) {S : Finset V} {k : ℕ} {t : ℤ}
+  (ne : S.Nonempty) (hn : ¬Pack.Has G S (k + 1)) (floorLoss : ∀ x ∈ S, t ≤ Pack.inside G S x) :
+  2 * Pack.score G S ≤ Pack.ceilingScore (↑k) (↑S.card) t
+'Pack.general_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Pack.general_edit.{u_1} {V : Type u_1} [LinearOrder V] (G : Pack.Graph V) {S : Finset V} {m : ℕ} (hm : 1 ≤ m)
+  (h : 5 * m + 2 ≤ S.card) (hn : ¬Pack.Has G S m) : 2 * Pack.score G S ≤ 2 * ↑m * ↑S.card - ↑m * (↑m + 1)
+'Pack.general_edit' depends on axioms: [propext, Classical.choice, Quot.sound]
+Pack.conjecture_1_4.{u_1} {V : Type u_1} [LinearOrder V] (G : Pack.Graph V) {S : Finset V} {m : ℕ} (hm : 1 ≤ m)
+  (h : 5 * m + 2 ≤ S.card)
+  (he : S.card.choose 2 + m * S.card < (Pack.edges G S).card + (Pack.colors G S).card + (m + 1).choose 2) :
+  Pack.Has G S m
+'Pack.conjecture_1_4' depends on axioms: [propext, Classical.choice, Quot.sound]
+Pack.equality_example {n m : ℕ} (hm : 1 ≤ m) (h : 5 * m + 2 ≤ n) :
+  ∃ (F : Pack.Graph ℕ),
+    Pack.Complete F (Finset.range n) ∧
+      (Pack.edges F (Finset.range n)).card + (Pack.colors F (Finset.range n)).card + (m + 1).choose 2 =
+          n.choose 2 + m * n ∧
+        ¬Pack.Has F (Finset.range n) m
+'Pack.equality_example' depends on axioms: [propext, Classical.choice, Quot.sound]
+Pack.total_pairs.{u_1} {V : Type u_1} [LinearOrder V] (G : Pack.Graph V) (S : Finset V) :
+  (Pack.edges G S).card + (Pack.holes G S).card = S.card.choose 2
+'Pack.total_pairs' depends on axioms: [propext, Classical.choice, Quot.sound]
+Pack.no_holes.{u_1} {V : Type u_1} [LinearOrder V] (G : Pack.Graph V) {S : Finset V} (h : Pack.Complete G S) :
+  (Pack.holes G S).card = 0
+'Pack.no_holes' depends on axioms: [propext, Classical.choice, Quot.sound]
+Pack.holes_erase.{u_1} {V : Type u_1} [LinearOrder V] (G : Pack.Graph V) {S : Finset V} {x : V} (hx : x ∈ S) :
+  (Pack.holes G (S.erase x)).card + (Pack.gap G S x).card = (Pack.holes G S).card
+'Pack.holes_erase' depends on axioms: [propext, Classical.choice, Quot.sound]
+Pack.holes_triple.{u_1} {V : Type u_1} [LinearOrder V] (G : Pack.Graph V) {S : Finset V} {x y z : V} (hx : x ∈ S)
+  (hy : y ∈ S) (hz : z ∈ S) (ht : Pack.Tri G x y z) :
+  (Pack.holes G (S \ {x, y, z})).card + (Pack.gap G S x).card + (Pack.gap G S y).card + (Pack.gap G S z).card =
+    (Pack.holes G S).card
+'Pack.holes_triple' depends on axioms: [propext, Classical.choice, Quot.sound]
+Pack.links.{u_1} {V : Type u_1} [LinearOrder V] (G : Pack.Graph V) {S H U : Finset V} (hs : U = S \ H) :
+  ∃ (A : V → Finset V),
+    (∀ x ∈ U, Pack.inside G S x ≤ Pack.inside G U x + ↑(A x ∩ H).card) ∧
+      (∀ x ∈ U, ∀ a ∈ A x, ∀ b ∈ A x, G.adj a b → Pack.Tri G x a b) ∧
+        ∀ x ∈ U, ∀ y ∈ U, G.adj x y → ∀ a ∈ A x, a ∈ A y → Pack.Tri G x y a
+'Pack.links' depends on axioms: [propext, Classical.choice, Quot.sound]
+Pack.rest_quiet.{u_1} {V : Type u_1} [LinearOrder V] (G : Pack.Graph V) {S H : Finset V} {k : ℕ}
+  (hp : Pack.Packing G S k H) (hn : ¬Pack.Has G S (k + 1)) : Pack.Quiet G (S \ H)
+'Pack.rest_quiet' depends on axioms: [propext, Classical.choice, Quot.sound]
+Pack.two_pair_bound.{u_1} {V : Type u_1} [LinearOrder V] (G : Pack.Graph V) {S H : Finset V} {k : ℕ} {t : ℤ}
+  (hp : Pack.Packing G S k H) (hn : ¬Pack.Has G S (k + 1)) (hsize : 4 * k + 3 ≤ S.card)
+  (hl : ∀ a ∈ S, t ≤ Pack.inside G S a) : t ≤ 2 * ↑k + 2
+'Pack.two_pair_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Pack.remove_three.{u_1} {V : Type u_1} [LinearOrder V] (G : Pack.Graph V) {S : Finset V} {k : ℕ} {a b c : V}
+  (ha : a ∈ S) (hb : b ∈ S) (hc : c ∈ S) (ht : Pack.Tri G a b c) (hn : ¬Pack.Has G S (k + 1)) :
+  S \ {a, b, c} ⊂ S ∧ (S \ {a, b, c}).card + 3 = S.card ∧ ¬Pack.Has G (S \ {a, b, c}) k
+'Pack.remove_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+Pack.choose_double (m : ℕ) : 2 * ↑((m + 1).choose 2) = ↑m * (↑m + 1)
+'Pack.choose_double' depends on axioms: [propext, Classical.choice, Quot.sound]
+Pack.cheap_triangle.{u_1} {V : Type u_1} [LinearOrder V] (G : Pack.Graph V) {S : Finset V} {k r : ℕ} (hk : 1 ≤ k)
+  (rp : 1 ≤ r) (hr : Pack.Width G S r) (hn : ¬Pack.Has G S (k + 1)) (packs : ∀ v ∈ S, Pack.Has G (S.erase v) k)
+  (ne : S.Nonempty) (hl : ∀ x ∈ S, 2 ≤ Pack.inside G S x) :
+  ∃ a ∈ S,
+    ∃ b ∈ S,
+      ∃ c ∈ S,
+        Pack.Tri G a b c ∧
+          Pack.score G S - Pack.score G (S \ {a, b, c}) ≤
+            ↑(Pack.cut r k) + 2 * ↑k - 1 + if S.card + 1 < Pack.cut r k then 2 * (↑k - 1) else 0
+'Pack.cheap_triangle' depends on axioms: [propext, Classical.choice, Quot.sound]
+Pack.quiet_of_no_one.{u_1} {V : Type u_1} [LinearOrder V] (G : Pack.Graph V) {S : Finset V} (hn : ¬Pack.Has G S 1) :
+  Pack.Quiet G S
+'Pack.quiet_of_no_one' depends on axioms: [propext, Quot.sound]
+Pack.envelope.{u_1} {V : Type u_1} [LinearOrder V] (G : Pack.Graph V) {S : Finset V} {k r : ℕ} (rp : 1 ≤ r)
+  (hr : Pack.Width G S r) (ne : S.Nonempty) (hn : ¬Pack.Has G S (k + 1)) : 2 * Pack.score G S ≤ Pack.cap r k S.card
+'Pack.envelope' depends on axioms: [propext, Classical.choice, Quot.sound]
+Pack.column_bound.{u_1} {V : Type u_1} [LinearOrder V] (G : Pack.Graph V) {S H : Finset V} {k r : ℕ} {t : ℤ}
+  (hp : Pack.Packing G S k H) (hn : ¬Pack.Has G S (k + 1)) (hr : Pack.Width G (S \ H) r) (rp : 1 ≤ r)
+  (hsize : 3 * k + r + 6 ≤ S.card) (hlarge : 5 * k < S.card) (hl : ∀ a ∈ S, t ≤ Pack.inside G S a) : t ≤ ↑k + ↑r
+'Pack.column_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Pack.threshold_minimum.{u_1} {V : Type u_1} [LinearOrder V] (G : Pack.Graph V) {S H : Finset V} {k r : ℕ} {t : ℤ}
+  (hp : Pack.Packing G S k H) (hn : ¬Pack.Has G S (k + 1)) (hr : Pack.Width G S r) (rp : 1 ≤ r) (hk : 1 ≤ k)
+  (hsize : min (6 * k + 5) (5 * k + r + 4) ≤ S.card + 1) (hl : ∀ a ∈ S, t ≤ Pack.inside G S a) :
+  t ≤ 2 * ↑k + 2 ∧ (2 ≤ k → r ≤ k + 1 → t ≤ ↑k + ↑r)
+'Pack.threshold_minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+Pack.holes_mono.{u_1} {V : Type u_1} [LinearOrder V] (G : Pack.Graph V) {S W : Finset V} (hw : W ⊆ S) :
+  (Pack.holes G W).card ≤ (Pack.holes G S).card
+'Pack.holes_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+Pack.near.{u_1} {V : Type u_1} [LinearOrder V] (G : Pack.Graph V) {S : Finset V} {d r m : ℕ} (hm : 1 ≤ m) (rp : 1 ≤ d)
+  (hr : Pack.Width G S d) (hn : ¬Pack.Has G S m)
+  (hrange : m = 1 ∨ min (6 * m) (5 * m + d) + r ≤ S.card ∧ m + 10 * r + 7 ≤ S.card) (hd : Pack.deficit G S m ≤ 2 * ↑r) :
+  (Pack.holes G S).card ≤ r * (r + 1)
+'Pack.near' depends on axioms: [propext, Classical.choice, Quot.sound]
+Pack.equality.{u_1} {V : Type u_1} [LinearOrder V] (G : Pack.Graph V) {S : Finset V} {d m : ℕ} (hm : 1 ≤ m) (rp : 1 ≤ d)
+  (hr : Pack.Width G S d) (hn : ¬Pack.Has G S m) (h : min (6 * m) (5 * m + d) ≤ S.card) (hg : m + 7 ≤ S.card)
+  (hd : Pack.deficit G S m = 0) :
+  (Pack.holes G S).card = 0 ∧
+    ∃ W ⊆ S,
+      W.card + m = S.card + 1 ∧
+        Pack.Quiet G W ∧
+          (Pack.colors G W).card + 1 = W.card ∧
+            (Pack.colors G S).card + (Pack.edges G W).card = (Pack.colors G W).card + (Pack.edges G S).card
+'Pack.equality' depends on axioms: [propext, Classical.choice, Quot.sound]
+Pack.edit_bound.{u_1} {V : Type u_1} [LinearOrder V] (G : Pack.Graph V) {S : Finset V} {m r : ℕ} (hm : 1 ≤ m)
+  (rp : 1 ≤ r) (hr : Pack.Width G S r) (hn : ¬Pack.Has G S m) (h : min (6 * m) (5 * m + r) ≤ S.card + 1) :
+  2 * Pack.score G S ≤ 2 * ↑m * ↑S.card - ↑m * (↑m + 1)
+'Pack.edit_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Pack.packing.{u_1} {V : Type u_1} [LinearOrder V] (G : Pack.Graph V) {S : Finset V} {m r : ℕ} (hm : 1 ≤ m) (rp : 1 ≤ r)
+  (hr : Pack.Width G S r) (h : min (6 * m) (5 * m + r) ≤ S.card + 1)
+  (he : S.card.choose 2 + m * S.card < (Pack.edges G S).card + (Pack.colors G S).card + (m + 1).choose 2) :
+  Pack.Has G S m
+'Pack.packing' depends on axioms: [propext, Classical.choice, Quot.sound]
+Pack.unrestricted.{u_1} {V : Type u_1} [LinearOrder V] (G : Pack.Graph V) {S : Finset V} {m : ℕ} (hm : 1 ≤ m)
+  (h : 6 * m ≤ S.card + 1)
+  (he : S.card.choose 2 + m * S.card < (Pack.edges G S).card + (Pack.colors G S).card + (m + 1).choose 2) :
+  Pack.Has G S m
+'Pack.unrestricted' depends on axioms: [propext, Classical.choice, Quot.sound]
+Pack.critical.{u_1} {V : Type u_1} [LinearOrder V] (G : Pack.Graph V) {S : Finset V} {m : ℕ} (hm : 1 ≤ m)
+  (hr : Pack.Width G S 3) (h : 5 * m + 2 ≤ S.card)
+  (he : S.card.choose 2 + m * S.card < (Pack.edges G S).card + (Pack.colors G S).card + (m + 1).choose 2) :
+  Pack.Has G S m
+'Pack.critical' depends on axioms: [propext, Classical.choice, Quot.sound]
+Pack.complete_width.{u_1} {V : Type u_1} (G : Pack.Graph V) {S : Finset V} (hg : Pack.Complete G S) : Pack.Width G S 1
+'Pack.complete_width' depends on axioms: [propext, Classical.choice, Quot.sound]
+Pack.complete_packing.{u_1} {V : Type u_1} [LinearOrder V] (G : Pack.Graph V) {S : Finset V} {m : ℕ} (hm : 1 ≤ m)
+  (hg : Pack.Complete G S) (h : 5 * m ≤ S.card) (he : m * S.card < (Pack.colors G S).card + (m + 1).choose 2) :
+  Pack.Has G S m
+'Pack.complete_packing' depends on axioms: [propext, Classical.choice, Quot.sound]
+Pack.inside_erase.{u_1} {V : Type u_1} [LinearOrder V] (G : Pack.Graph V) (U : Finset V) (x y : V) :
+  Pack.inside G U x ≤ Pack.inside G (U.erase y) x + 1
+'Pack.inside_erase' depends on axioms: [propext, Classical.choice, Quot.sound]
+Pack.one_edge.{u_1} {V : Type u_1} [LinearOrder V] (G : Pack.Graph V) {U : Finset V} (hq : Pack.Quiet G U)
+  (hu : U.Nonempty) :
+  (∃ x ∈ U, Pack.inside G U x ≤ 1 - ↑U.card) ∨ ∃ x ∈ U, ∃ y ∈ U, G.adj x y ∧ Pack.inside G U x + Pack.inside G U y ≤ 2
+'Pack.one_edge' depends on axioms: [propext, Classical.choice, Quot.sound]
+Pack.two_edges.{u_1} {V : Type u_1} [LinearOrder V] (G : Pack.Graph V) {U : Finset V} {k : ℕ} (hq : Pack.Quiet G U)
+  (hsize : k + 3 ≤ U.card) :
+  (∃ x ∈ U, Pack.inside G U x ≤ 2 - ↑k) ∨
+    ∃ x ∈ U,
+      ∃ y ∈ U,
+        ∃ z ∈ U,
+          ∃ w ∈ U,
+            G.adj x y ∧
+              G.adj z w ∧
+                x ≠ z ∧
+                  x ≠ w ∧
+                    y ≠ z ∧ y ≠ w ∧ Pack.inside G U x + Pack.inside G U y + Pack.inside G U z + Pack.inside G U w ≤ 8
+'Pack.two_edges' depends on axioms: [propext, Classical.choice, Quot.sound]
+Pack.active.{u_1} {V : Type u_1} [LinearOrder V] (G : Pack.Graph V) {S : Finset V} {v : V} (hv : v ∈ S)
+  (hl : ∀ a ∈ S, 2 ≤ Pack.inside G S a) : ∃ b ∈ S, ∃ c ∈ S, Pack.Tri G v b c ∧ G.col v b ∉ Pack.colors G (S.erase v)
+'Pack.active' depends on axioms: [propext, Classical.choice, Quot.sound]
+Pack.lost_le.{u_1} {V : Type u_1} [LinearOrder V] (G : Pack.Graph V) {S : Finset V} {v : V} (hv : v ∈ S) :
+  Pack.score G S - Pack.score G (S.erase v) ≤ Pack.inside G S v
+'Pack.lost_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+Pack.coarse.{u_1} {V : Type u_1} [LinearOrder V] (G : Pack.Graph V) {S H : Finset V} {v : V} {k : ℕ} {t : ℤ}
+  (hp : Pack.Packing G S k H) (hn : ¬Pack.Has G S (k + 1)) (nv : v ∉ H) (hv : v ∈ S)
+  (ht : ∀ a ∈ S, t ≤ Pack.inside G S a) : t ≤ 3 * ↑k + 1
+'Pack.coarse' depends on axioms: [propext, Classical.choice, Quot.sound]
+Pack.width_sub.{u_1} {V : Type u_1} (G : Pack.Graph V) {S W : Finset V} {r : ℕ} (h : Pack.Width G S r) (hw : W ⊆ S) :
+  Pack.Width G W r
+'Pack.width_sub' depends on axioms: [propext, Quot.sound]
+Pack.pivot.{u_1} {V : Type u_1} [LinearOrder V] (G : Pack.Graph V) {S : Finset V} {v : V} {r : ℕ}
+  (hr : Pack.Width G S r) (hv : v ∈ S) (hl : ∀ a ∈ S, 2 ≤ Pack.inside G S a) :
+  ∃ b ∈ S,
+    ∃ c ∈ S,
+      Pack.Tri G v b c ∧
+        G.col v b ∉ Pack.colors G (S.erase v) ∧ (↑r < Pack.inside G S v → G.col v c ∉ Pack.colors G (S.erase v))
+'Pack.pivot' depends on axioms: [propext, Classical.choice, Quot.sound]
+Pack.lost_eq.{u_1} {V : Type u_1} [LinearOrder V] (G : Pack.Graph V) {S : Finset V} {v : V} (hv : v ∈ S) :
+  Pack.score G S - Pack.score G (S.erase v) = Pack.inside G S v
+'Pack.lost_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+Pack.Reading.check_original {n m : ℕ} (E : Finset (Fin n × Fin n)) (hE : ∀ p ∈ E, p.1 < p.2) (label : Fin n × Fin n → ℕ)
+  (hm : 1 ≤ m) (hn : 5 * m + 2 ≤ n)
+  (hc : n.choose 2 + m * n - (m + 1).choose 2 < E.card + (Finset.image label E).card) :
+  ∃ (a : Fin m → Fin n) (b : Fin m → Fin n) (c : Fin m → Fin n),
+    (∀ (i : Fin m),
+        a i ≠ b i ∧
+          a i ≠ c i ∧
+            b i ≠ c i ∧
+              Pack.Reading.canonical (a i) (b i) ∈ E ∧
+                Pack.Reading.canonical (a i) (c i) ∈ E ∧
+                  Pack.Reading.canonical (b i) (c i) ∈ E ∧
+                    label (Pack.Reading.canonical (a i) (b i)) ≠ label (Pack.Reading.canonical (a i) (c i)) ∧
+                      label (Pack.Reading.canonical (a i) (b i)) ≠ label (Pack.Reading.canonical (b i) (c i)) ∧
+                        label (Pack.Reading.canonical (a i) (c i)) ≠ label (Pack.Reading.canonical (b i) (c i))) ∧
+      ∀ (i j : Fin m), i ≠ j → Disjoint {a i, b i, c i} {a j, b j, c j}
+'Pack.Reading.check_original' depends on axioms: [propext, Classical.choice, Quot.sound]
+Pack.best_exists.{u_1} {V : Type u_1} [LinearOrder V] (G : Pack.Graph V) {S : Finset V} {k : ℕ} (yes : Pack.Has G S k)
+  (no : ¬Pack.Has G S (k + 1)) : ∃ (H : Finset V), Pack.Packing G S k H ∧ Pack.Best G S (S \ H) H k
+'Pack.best_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+Pack.best_restrict.{u_1} {V : Type u_1} [LinearOrder V] (G : Pack.Graph V) {U S H : Finset V} {k : ℕ} {a b c : V}
+  (sa : a ∈ S) (sb : b ∈ S) (sc : c ∈ S) (na : a ∉ H) (nb : b ∉ H) (nc : c ∉ H) (ht : Pack.Tri G a b c)
+  (dis : Disjoint U (insert a (insert b (insert c H))))
+  (opt : Pack.Best G S U (insert a (insert b (insert c H))) (k + 1)) : Pack.Best G S U H k
+'Pack.best_restrict' depends on axioms: [propext, Classical.choice, Quot.sound]
+Pack.replace_gap.{u_1} {V : Type u_1} [LinearOrder V] (G : Pack.Graph V) {U S H : Finset V} {k : ℕ} {a b c : V}
+  (p : Pack.Packing G S k H) (su : U ⊆ S) (dis : Disjoint U (insert a (insert b (insert c H))))
+  (opt : Pack.Best G S U (insert a (insert b (insert c H))) (k + 1)) (sa : a ∈ S) (sb : b ∈ S) (na : a ∉ H) (nb : b ∉ H)
+  (ac : a ≠ c) (bc : b ≠ c) (nc : c ∉ H) {x : V} (hx : x ∈ U) (t : Pack.Tri G x a b) :
+  (Pack.gap G U x).card ≤ (Pack.gap G U c).card
+'Pack.replace_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+Pack.complete_edit.{u_1} {V : Type u_1} [LinearOrder V] (G : Pack.Graph V) {S : Finset V} {m : ℕ} (hm : 1 ≤ m)
+  (hg : Pack.Complete G S) (h : 5 * m ≤ S.card + 2) (hn : ¬Pack.Has G S m) :
+  2 * Pack.score G S ≤ 2 * ↑m * ↑S.card - ↑m * (↑m + 1)
+'Pack.complete_edit' depends on axioms: [propext, Classical.choice, Quot.sound]
+Pack.complete_threshold.{u_1} {V : Type u_1} [LinearOrder V] (G : Pack.Graph V) {S : Finset V} {m : ℕ} (hm : 1 ≤ m)
+  (hg : Pack.Complete G S) (h : 5 * m ≤ S.card + 2) (he : m * S.card < (Pack.colors G S).card + (m + 1).choose 2) :
+  Pack.Has G S m
+'Pack.complete_threshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+Pack.complete_equality.{u_1} {V : Type u_1} [LinearOrder V] (G : Pack.Graph V) {S : Finset V} {m : ℕ} (hm : 1 ≤ m)
+  (hg : Pack.Complete G S) (hn : ¬Pack.Has G S m) (h : 5 * m ≤ S.card + 1) (hd : Pack.deficit G S m ≤ 0) :
+  ∃ W ⊆ S, W.card + m = S.card + 1 ∧ Pack.Quiet G W ∧ (Pack.colors G W).card + 1 = W.card
+'Pack.complete_equality' depends on axioms: [propext, Classical.choice, Quot.sound]
+Pack.sharp {n m : ℕ} (hm : 1 ≤ m) (hmn : m ≤ n) :
+  ∃ (G : Pack.Graph ℕ),
+    Pack.Complete G (Finset.range n) ∧
+      (Pack.colors G (Finset.range n)).card * 2 + m * (m + 1) = 2 * m * n ∧ ¬Pack.Has G (Finset.range n) m
+'Pack.sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+Pack.signed_links.{u_1} {V : Type u_1} [LinearOrder V] (G : Pack.Graph V) {S H U : Finset V} (hs : U = S \ H)
+  (ph : H ⊆ S) :
+  ∃ (A : V → Finset V),
+    (∀ x ∈ U, Pack.inside G S x + ↑(Pack.gap G H x).card ≤ Pack.inside G U x + ↑(A x ∩ H).card) ∧
+      (∀ x ∈ U, ∀ a ∈ A x, ∀ b ∈ A x, G.adj a b → Pack.Tri G x a b) ∧
+        ∀ x ∈ U, ∀ y ∈ U, G.adj x y → ∀ a ∈ A x, a ∈ A y → Pack.Tri G x y a
+'Pack.signed_links' depends on axioms: [propext, Classical.choice, Quot.sound]
+Pack.signed_minimum.{u_1} {V : Type u_1} [LinearOrder V] (G : Pack.Graph V) {S : Finset V} {k : ℕ} {t : ℤ}
+  (yes : Pack.Has G S k) (no : ¬Pack.Has G S (k + 1)) (low : ∀ x ∈ S, t ≤ Pack.inside G S x) :
+  (↑S.card - 3 * ↑k) * (t - ↑k - 1) ≤ 6 * ↑k
+'Pack.signed_minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+Pack.near_minimum.{u_1} {V : Type u_1} [LinearOrder V] (G : Pack.Graph V) {S : Finset V} {k : ℕ} {t : ℤ}
+  (yes : Pack.Has G S k) (no : ¬Pack.Has G S (k + 1)) (low : ∀ x ∈ S, t ≤ Pack.inside G S x) (big : 5 * k < S.card) :
+  t ≤ ↑k + 3
+'Pack.near_minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+Pack.single_block.{u_1} {V : Type u_1} [LinearOrder V] (G : Pack.Graph V) {S H : Finset V} {t : ℤ}
+  (hg : Pack.Complete G S) (hp : Pack.Packing G S 1 H) (hn : ¬Pack.Has G S 2) (hs : 7 ≤ S.card)
+  (hl : ∀ x ∈ S, t ≤ Pack.inside G S x) : t ≤ 2
+'Pack.single_block' depends on axioms: [propext, Classical.choice, Quot.sound]
+Pack.six.{u_1} {V : Type u_1} [LinearOrder V] (G : Pack.Graph V) {S : Finset V} (hg : Pack.Complete G S)
+  (hs : S.card = 6) (hn : ¬Pack.Has G S 2) : (Pack.colors G S).card ≤ 11
+'Pack.six' depends on axioms: [propext, Classical.choice, Quot.sound]
+Pack.deficit_erase.{u_1} {V : Type u_1} [LinearOrder V] (G : Pack.Graph V) {S : Finset V} {v : V} {k : ℕ} (hv : v ∈ S) :
+  Pack.deficit G (S.erase v) k + 2 * ↑(Pack.gap G S v).card ≤ Pack.deficit G S (k + 1)
+'Pack.deficit_erase' depends on axioms: [propext, Classical.choice, Quot.sound]
+Pack.essential.{u_1} {V : Type u_1} [LinearOrder V] (G : Pack.Graph V) {S : Finset V} {k r d : ℕ} (hk : 1 ≤ k)
+  (rp : 1 ≤ d) (hr : Pack.Width G S d) (hn : ¬Pack.Has G S (k + 1))
+  (h : min (6 * (k + 1)) (5 * (k + 1) + d) + r ≤ S.card) (hg : k + 1 + 10 * r + 7 ≤ S.card)
+  (hdef : Pack.deficit G S (k + 1) ≤ 2 * ↑r) : ∃ v ∈ S, ¬Pack.Has G (S.erase v) k
+'Pack.essential' depends on axioms: [propext, Classical.choice, Quot.sound]
+Pack.core.{u_1} {V : Type u_1} [LinearOrder V] (G : Pack.Graph V) {S : Finset V} {d r m : ℕ} (hm : 1 ≤ m) (rp : 1 ≤ d)
+  (hr : Pack.Width G S d) (hn : ¬Pack.Has G S m) (h : min (6 * m) (5 * m + d) + r ≤ S.card)
+  (hg : m + 10 * r + 7 ≤ S.card) (hdef : Pack.deficit G S m ≤ 2 * ↑r) :
+  ∃ W ⊆ S,
+    W.card + m = S.card + 1 ∧
+      ¬Pack.Has G W 1 ∧ Pack.deficit G W 1 + 2 * (↑(Pack.holes G S).card - ↑(Pack.holes G W).card) ≤ Pack.deficit G S m
+'Pack.core' depends on axioms: [propext, Classical.choice, Quot.sound]
+Pack.fresh_mem.{u_1} {V : Type u_1} [LinearOrder V] (G : Pack.Graph V) {W : Finset V} {v : V} {c : ℕ} :
+  c ∈ Pack.fresh G W v ↔ ∃ y ∈ W, G.adj v y ∧ G.col v y ∉ Pack.colors G W ∧ G.col v y = c
+'Pack.fresh_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+Pack.star_select.{u_1} {V : Type u_1} [LinearOrder V] (G : Pack.Graph V) (W : Finset V) (v : V) :
+  ∃ (X : Finset V), Pack.Star G W v X ∧ X.card = (Pack.fresh G W v).card
+'Pack.star_select' depends on axioms: [propext, Classical.choice, Quot.sound]
+Pack.star_pair.{u_1} {V : Type u_1} [LinearOrder V] (G : Pack.Graph V) {W : Finset V} {v x y : V} {X : Finset V}
+  (h : Pack.Star G W v X) (hx : x ∈ X) (hy : y ∈ X) (ha : G.adj x y) : Pack.Tri G v x y
+'Pack.star_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+Pack.score_erase.{u_1} {V : Type u_1} [LinearOrder V] (G : Pack.Graph V) {S : Finset V} {v : V} (hv : v ∈ S) :
+  Pack.score G S ≤ Pack.score G (S.erase v) + ↑(Pack.fresh G (S.erase v) v).card - ↑(Pack.gap G S v).card
+'Pack.score_erase' depends on axioms: [propext, Classical.choice, Quot.sound]
+Pack.erase_cost.{u_1} {V : Type u_1} [LinearOrder V] (G : Pack.Graph V) {S : Finset V} {v : V} (hv : v ∈ S) :
+  Pack.score G S ≤ Pack.score G (S.erase v) + ↑S.card - 1
+'Pack.erase_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+Pack.pack_size.{u_1} {V : Type u_1} [LinearOrder V] (G : Pack.Graph V) {S H : Finset V} {k : ℕ}
+  (hp : Pack.Packing G S k H) : H.card = 3 * k
+'Pack.pack_size' depends on axioms: [propext, Quot.sound]
+Pack.pack_sub.{u_1} {V : Type u_1} [LinearOrder V] (G : Pack.Graph V) {S H : Finset V} {k : ℕ}
+  (hp : Pack.Packing G S k H) : H ⊆ S
+'Pack.pack_sub' depends on axioms: [propext, Quot.sound]
+Pack.enlarge.{u_1} {V : Type u_1} [LinearOrder V] (G : Pack.Graph V) {S W H : Finset V} {k : ℕ}
+  (hp : Pack.Packing G W k H) (h : W ⊆ S) : Pack.Packing G S k H
+'Pack.enlarge' depends on axioms: [propext, Quot.sound]
+Pack.indexed_family.{u_1} {V : Type u_1} [LinearOrder V] (G : Pack.Graph V) {S H : Finset V} {m : ℕ}
+  (p : Pack.Packing G S m H) :
+  ∃ (x : Fin m → V) (y : Fin m → V) (z : Fin m → V),
+    (∀ (i : Fin m), {x i, y i, z i} ⊆ H ∧ Pack.Tri G (x i) (y i) (z i)) ∧
+      ∀ (i j : Fin m), i ≠ j → Disjoint {x i, y i, z i} {x j, y j, z j}
+'Pack.indexed_family' depends on axioms: [propext, Quot.sound]
+Pack.statement.{u_1} {V : Type u_1} [LinearOrder V] (G : Pack.Graph V) {S : Finset V} {m : ℕ} (hm : 1 ≤ m)
+  (h : 5 * m + 2 ≤ S.card)
+  (he :
+    ↑(S.card * (S.card - 1) / 2) + ↑m * ↑S.card - ↑(m * (m + 1) / 2) <
+      ↑(Pack.edges G S).card + ↑(Pack.colors G S).card) :
+  ∃ (x : Fin m → V) (y : Fin m → V) (z : Fin m → V),
+    (∀ (i : Fin m),
+        x i ∈ S ∧
+          y i ∈ S ∧
+            z i ∈ S ∧
+              x i ≠ y i ∧
+                x i ≠ z i ∧
+                  y i ≠ z i ∧
+                    G.adj (x i) (y i) ∧
+                      G.adj (x i) (z i) ∧
+                        G.adj (y i) (z i) ∧
+                          G.col (x i) (y i) ≠ G.col (x i) (z i) ∧
+                            G.col (x i) (y i) ≠ G.col (y i) (z i) ∧ G.col (x i) (z i) ≠ G.col (y i) (z i)) ∧
+      ∀ (i j : Fin m), i ≠ j → Disjoint {x i, y i, z i} {x j, y j, z j}
+'Pack.statement' depends on axioms: [propext, Classical.choice, Quot.sound]
+Pack.tent_zero (n : ℕ) : Pack.tent 0 n = 2 * ↑n - 2
+'Pack.tent_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+Pack.tent_empty (k : ℕ) (hk : 1 ≤ k) : 0 ≤ Pack.tent k 0
+'Pack.tent_empty' depends on axioms: [propext, Classical.choice, Quot.sound]
+Pack.tent_light (k n : ℕ) (h : 1 ≤ n) : Pack.tent k (n - 1) + 2 ≤ Pack.tent k n
+'Pack.tent_light' depends on axioms: [propext, Classical.choice, Quot.sound]
+Pack.tent_drop (k n : ℕ) (hk : 1 ≤ k) (h : 1 ≤ n) : Pack.tent (k - 1) (n - 1) + 2 * (↑n - 1) ≤ Pack.tent k n
+'Pack.tent_drop' depends on axioms: [propext, Classical.choice, Quot.sound]
+Pack.tent_triple (k n : ℕ) (hk : 1 ≤ k) (h : 3 ≤ n) :
+  Pack.tent (k - 1) (n - 3) +
+      2 *
+        (↑(max n (Pack.turn k)) + 2 * ↑k - 1 +
+          if n + 1 < Pack.turn k then 2 * (↑k - 1) else if n < Pack.turn k then ↑k - 1 else 0) ≤
+    Pack.tent k n
+'Pack.tent_triple' depends on axioms: [propext, Classical.choice, Quot.sound]
+Pack.tent_large (k n : ℕ) (h : Pack.turn k ≤ n) : Pack.tent k n = 2 * (↑k + 1) * ↑n - (↑k + 1) * (↑k + 2)
+'Pack.tent_large' depends on axioms: [propext, Quot.sound]
+Pack.independent_star.{u_1} {V : Type u_1} [LinearOrder V] (G : Pack.Graph V) {S X : Finset V} {v : V}
+  (hn : ¬∃ a ∈ S, ∃ b ∈ S, ∃ c ∈ S, Pack.Tri G a b c) (hv : v ∈ S) (hX : Pack.Star G (S.erase v) v X) : Pack.Indep G X
+'Pack.independent_star' depends on axioms: [propext, Classical.choice, Quot.sound]
+Pack.tight.{u_1} {V : Type u_1} [LinearOrder V] (G : Pack.Graph V) {S X : Finset V} {v x : V}
+  (hn : ¬∃ a ∈ S, ∃ b ∈ S, ∃ c ∈ S, Pack.Tri G a b c) (hv : v ∈ S)
+  (hmax : ∀ y ∈ S, (Pack.gap G S y).card ≤ (Pack.gap G S v).card) (hX : Pack.Star G (S.erase v) v X)
+  (he : X.card = (Pack.gap G S v).card + 1) (hp : 1 < X.card) (hx : x ∈ X) :
+  (Pack.fresh G ((S.erase v).erase x) x).card ≤ (Pack.gap G S v).card
+'Pack.tight' depends on axioms: [propext, Classical.choice, Quot.sound]
+Pack.total_inside.{u_1} {V : Type u_1} [LinearOrder V] (G : Pack.Graph V) {U : Finset V} (hq : Pack.Quiet G U) :
+  ∑ x ∈ U, Pack.inside G U x ≤ ↑U.card
+'Pack.total_inside' depends on axioms: [propext, Classical.choice, Quot.sound]
+Pack.ceiling_zero (n t : ℤ) : Pack.ceilingScore 0 n t = 2 * n - 2
+'Pack.ceiling_zero' depends on axioms: [propext, Quot.sound]
+Pack.ceiling_small {k n : ℤ} (hk : 1 ≤ k) (hn : 0 ≤ n) (small : n ≤ 3) (t : ℤ) : 6 ≤ Pack.ceilingScore k n t
+'Pack.ceiling_small' depends on axioms: [propext, Classical.choice, Quot.sound]
+Pack.ceiling_drop {k : ℤ} (hk : 1 ≤ k) (n t s : ℤ) :
+  Pack.ceilingScore (k - 1) (n - 1) s + 2 * (n - 1) ≤ Pack.ceilingScore k n t
+'Pack.ceiling_drop' depends on axioms: [propext, Classical.choice, Quot.sound]
+Pack.ceiling_point {k n v t : ℤ} (hk : 1 ≤ k) (ht : t ≤ v) (cheap : Pack.takePoint k (5 * k + 7 - n) v) :
+  Pack.ceilingScore k (n - 1) (v - 1) + 2 * v ≤ Pack.ceilingScore k n t
+'Pack.ceiling_point' depends on axioms: [propext, Classical.choice, Quot.sound]
+Pack.ceiling_triangle {k n v t : ℤ} (hk : 1 ≤ k) (ht : t ≤ v) (high : ¬Pack.takePoint k (5 * k + 7 - n) v)
+  (coarse : v ≤ 3 * k + 1) (near : 5 * k + 7 - n ≤ 3 → v ≤ k + 3) (s : ℤ) :
+  Pack.ceilingScore (k - 1) (n - 3) s + 2 * Pack.triplePrice k v ≤ Pack.ceilingScore k n t
+'Pack.ceiling_triangle' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS transitive axiom audit for 787 declarations, union [propext, Quot.sound, Classical.choice]
+
+exit 0

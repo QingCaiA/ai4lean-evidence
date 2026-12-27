@@ -1,0 +1,50 @@
+{
+  "R04": {
+    "decls": 127,
+    "theorems": 103,
+    "modules": 13,
+    "extra": [
+      "AnchorProducts.problem80",
+      "AnchorProducts.problem90"
+    ]
+  },
+  "R05": {
+    "decls": 2181,
+    "theorems": 2131,
+    "modules": 11,
+    "extra": [
+      "Specification.obstruction",
+      "Specification.positive",
+      "Specification.extension"
+    ]
+  },
+  "R12": {
+    "decls": 888,
+    "theorems": 794,
+    "modules": 11,
+    "extra": [
+      "Subtraction.threshold",
+      "Subtraction.joint_spectrum"
+    ]
+  },
+  "R27": {
+    "decls": 563,
+    "theorems": 447,
+    "modules": 28,
+    "extra": [
+      "Rainbow.pseudoforest_threshold",
+      "Rainbow.cycle_threshold",
+      "Rainbow.square_threshold"
+    ]
+  },
+  "R73": {
+    "decls": 787,
+    "theorems": 722,
+    "modules": 39,
+    "extra": [
+      "Pack.statement",
+      "Pack.conjecture_1_4",
+      "Pack.Reading.check_original"
+    ]
+  }
+}

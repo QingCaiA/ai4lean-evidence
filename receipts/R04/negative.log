@@ -1,0 +1,29 @@
+$ lean.exe -j2 -s65536 -DwarningAsError=true Wrong04.lean
+Wrong04.lean:7:71: error: type mismatch
+  problem80 γ δ
+has type
+  Assoc (γ • wedge false) (δ • metric false) ↔ δ = -γ ^ 2 : Prop
+but is expected to have type
+  Assoc (γ • wedge false) (δ • metric false) ↔ δ = γ ^ 2 : Prop
+
+exit 1
+$ lean.exe -j2 -s65536 -DwarningAsError=true -o Hole.olean Hole.lean
+Hole.lean:1:8: error: declaration uses 'sorry'
+
+exit 1
+$ lean.exe -j2 -s65536 -DwarningAsError=true -o Mismatch.olean Mismatch.lean
+Mismatch.lean:2:19: error: type mismatch
+  other
+has type
+  True : Prop
+but is expected to have type
+  False : Prop
+
+exit 1
+$ lean.exe -j2 -s65536 -DwarningAsError=true -o Injected.olean Injected.lean
+
+exit 0
+$ lean.exe -j2 -s65536 -DwarningAsError=true --run <PROJECT>/Replay19.lean Injected
+uncaught exception: project axiom: extraPremise
+
+exit 1

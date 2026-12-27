@@ -1,0 +1,22 @@
+$ python.exe -B -X utf8 verify.py --all
+PASS: 468 numerators x 19,683 denominators = 9,211,644 pairs over F_3.
+Exactly one denominator per numerator, D = -adj(A).
+Survivors: 9,211,644 triples visited, 3,129,516 defined on both sides, 0 disagreements.
+
+exit 0
+$ python.exe -B -X utf8 check_domain.py
+metric     gamma  delta  size  comparable  failures
+Euclidean      1      0    15        1479       768
+Euclidean      1      1    15         291         0
+Euclidean      1      2    15        1059         0
+Euclidean      2      0    15        1479       768
+Euclidean      2      1    15         291         0
+Euclidean      2      2    15        1059         0
+Minkowski      1      0    15        1479       768
+Minkowski      1      1    15         291         0
+Minkowski      1      2    15        1059         0
+Minkowski      2      0    15        1479       768
+Minkowski      2      1    15         291         0
+Minkowski      2      2    15        1059         0
+
+exit 0

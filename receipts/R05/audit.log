@@ -1,0 +1,45 @@
+'Gallai.join' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gallai.leaf' does not depend on any axioms
+
+'Gallai.AuditSize.checkedSlots' does not depend on any axioms
+
+'Gallai.tableChecked' does not depend on any axioms
+
+'Gallai.extend' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gallai.threshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+'Gallai.unsort' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+'Gallai.lowerSix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gallai.notAllAt12' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+'Gallai.thirteen' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Gallai.gSix : (∀ (n : Nat), 13 ≤ n → Gallai.AllAt n) ∧ ∀ (m : Nat), (∀ (n : Nat), m ≤ n → Gallai.AllAt n) → 13 ≤ m
+'Gallai.allAt13' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gallai.allFrom13' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gallai.gSix' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+def Specification.feasible : Nat → (Nat → Nat) → Prop :=
+fun n w =>
+  ∃ color,
+    (∀ (i j k : Nat), i < n → j < i → k < j → color i j = color j k ∨ color i j = color i k ∨ color i k = color j k) ∧
+      (∀ (i j : Nat), color i j = color j i) ∧
+        (∀ (i j : Nat), i < n → j < i → color i j < 6) ∧
+          ∀ (c : Nat),
+            c < 6 →
+              (List.map (fun i => (List.filter (fun j => color i j == c) (List.range i)).length) (List.range n)).sum =
+                w c
+def Specification.universal : Nat → Prop :=
+fun n => ∀ (w : Nat → Nat), w 0 + w 1 + w 2 + w 3 + w 4 + w 5 = n * (n - 1) / 2 → Specification.feasible n w
+Specification.obstruction : ¬Specification.feasible 12 fun c => if c = 0 then 26 else 8
+Specification.negative : ¬Specification.universal 12
+Specification.positive : Specification.universal 13
+Specification.extension (n : Nat) : 13 ≤ n → Specification.universal n
+Specification.exactThreshold (m : Nat) : (∀ (n : Nat), m ≤ n → Specification.universal n) ↔ 13 ≤ m
+'Specification.obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Specification.negative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Specification.positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Specification.extension' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Specification.exactThreshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+

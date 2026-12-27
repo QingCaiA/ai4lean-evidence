@@ -1,0 +1,120 @@
+{
+  "type": "historical command output recovered after publication",
+  "version": "R04",
+  "commit": "878d47af0d26f4d7f4029846621f3a3d39349b83",
+  "git_tree": "faa707bd90f2116a56527453da8e8704e8e6864c",
+  "commit_time": "2026-12-12T10:54:54+08:00",
+  "relation": "Successful pre-commit check. The subsequent recorded commit and tree match Git. There is no contemporaneous per-file hash mapping for the build inputs.",
+  "project": "associative-anchor-products",
+  "audit_source_sha256": "a60749c1ac60dfd320253e3deefca41d163888b324a45c4eccdf9a7d6bb6cd59",
+  "lean_toolchain": "leanprover/lean4:v4.19.0",
+  "locked_dependencies": {
+    "mathlib": "c44e0c8ee63ca166450922a373c7409c5d26b00b",
+    "plausible": "77e08eddc486491d7b9e470926b3dbe50319451a",
+    "LeanSearchClient": "25078369972d295301f5a1e53c3e5850cf6d9d4c",
+    "importGraph": "e6a9f0f5ee3ccf7443a0070f92b62f8db12ae82b",
+    "proofwidgets": "c4919189477c3221e6a204008998b0d724f49904",
+    "aesop": "5d50b08dedd7d69b3d9b3176e0d58a23af228884",
+    "Qq": "fa4f7f15d97591a9cf3aa7724ba371c7fc6dda02",
+    "batteries": "f5d04a9c4973d401c8c92500711518f7c656f034",
+    "Cli": "02dbd02bc00ec4916e99b04b2245b30200e200d0"
+  },
+  "clean_check_commands": [
+    "lean --version",
+    "lake clean anchorProducts",
+    "lake build",
+    "lake env lean -DwarningAsError=true Audit.lean"
+  ],
+  "observations": [
+    {
+      "time": "2026-12-12T02:52:11.952Z",
+      "scope": "earlier rejected audit",
+      "exit_code": 1,
+      "excerpt": "Audit.lean:23:0: error: Unexpected axiom in project: Pi.instAdd._elambda_1"
+    },
+    {
+      "time": "2026-12-12T02:52:39.869Z",
+      "scope": "audit scope changed",
+      "note": "Select all constants with isUnsafe = false in the project modules."
+    },
+    {
+      "time": "2026-12-12T02:52:57.059Z",
+      "scope": "first corrected audit",
+      "excerpt": "Checked 128 declarations in 13 modules. Axioms: [propext, Classical.choice, Quot.sound]"
+    },
+    {
+      "time": "2026-12-12T02:54:18.926Z",
+      "scope": "source scan",
+      "excerpt": "Checked 14 files, no placeholders"
+    },
+    {
+      "time": "2026-12-12T02:54:40.453Z",
+      "scope": "build flags and lock check",
+      "excerpt": [
+        "Modules built with warnings as errors 13",
+        "All 9 dependency checkouts match the locked revisions"
+      ]
+    },
+    {
+      "time": "2026-12-12T02:54:43.440Z",
+      "scope": "clean build and transitive axiom collection",
+      "exit_code": 0,
+      "excerpt": "Checked 128 declarations in 13 modules. Axioms: [propext, Classical.choice, Quot.sound]"
+    },
+    {
+      "time": "2026-12-12T02:54:54.592Z",
+      "scope": "git commit",
+      "exit_code": 0,
+      "excerpt": "[main 878d47a] Formalize both anchor-product classifications in Lean 4 and Mathlib"
+    },
+    {
+      "time": "2026-12-12T02:55:20.757Z",
+      "scope": "git push",
+      "exit_code": 0,
+      "excerpt": "9cd7ed3..878d47a  main -> main"
+    }
+  ],
+  "output_convention": "Only the captured command output, merged in poll order with LF line endings. Timestamps are UTC except the explicit offset on commit_time.",
+  "clean_check_output": [
+    "Lean (version 4.19.0, x86_64-w64-windows-gnu, commit 6caaee842e94, Release)",
+    "✔ [1503/1516] Built AnchorProducts.Basic",
+    "✔ [1504/1516] Built AnchorProducts.Algebra",
+    "✔ [1505/1516] Built AnchorProducts.Rows",
+    "✔ [1506/1516] Built AnchorProducts.Matrix",
+    "✔ [1507/1516] Built AnchorProducts.Geometry",
+    "✔ [1508/1516] Built AnchorProducts.Classification",
+    "✔ [1509/1516] Built AnchorProducts.Star",
+    "✔ [1510/1516] Built AnchorProducts.StarNorm",
+    "✔ [1511/1516] Built AnchorProducts.Scalar",
+    "✔ [1512/1516] Built AnchorProducts.ChartNecessity",
+    "✔ [1513/1516] Built AnchorProducts.ChartThree",
+    "✔ [1514/1516] Built AnchorProducts.Problems",
+    "✔ [1515/1516] Built AnchorProducts",
+    "Build completed successfully.",
+    "@AnchorProducts.problem80 : ∀ {F : Type} [inst : Field F] [inst_1 : NeZero 2] (γ δ : F),",
+    "  AnchorProducts.Assoc (γ • AnchorProducts.wedge false) (δ • AnchorProducts.metric false) ↔ δ = -γ ^ 2",
+    "@AnchorProducts.problem90 : ∀ {F : Type} [inst : Field F] [inst_1 : NeZero 2] (γ δ : F),",
+    "  AnchorProducts.Assoc (γ • AnchorProducts.wedge true) (δ • AnchorProducts.metric true) ↔ δ = -γ ^ 2",
+    "@AnchorProducts.matrix_classification : ∀ {F : Type} [inst : Field F] [inst_1 : NeZero 2]",
+    "  (A : Matrix (Fin 3) (Fin 3) F),",
+    "  A.IsSymm →",
+    "    A.det ≠ 0 →",
+    "      ∀ (D : AnchorProducts.Form F),",
+    "        (AnchorProducts.Assoc (AnchorProducts.matCross A) D ↔ D = -AnchorProducts.matForm A) ∧",
+    "          (AnchorProducts.Cancels (AnchorProducts.matCross A) D ↔ D = -AnchorProducts.matForm A)",
+    "@AnchorProducts.input_classification : ∀ {F : Type} [inst : Field F] [inst_1 : NeZero 2] (m : Bool) (γ δ : F),",
+    "  AnchorProducts.InputAssoc m γ δ ↔ δ = -γ ^ 2",
+    "@AnchorProducts.chart_classification : ∀ {F : Type} [inst : Field F] [inst_1 : NeZero 2] (m : Bool) (γ δ : F),",
+    "  γ ≠ 0 → (AnchorProducts.ChartAssoc m γ δ ↔ δ = -γ ^ 2 ∨ Nat.card F = 3 ∧ δ = 1)",
+    "'AnchorProducts.problem80' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'AnchorProducts.problem90' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'AnchorProducts.star_difference' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'AnchorProducts.input_classification' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'AnchorProducts.bilinear_classification' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'AnchorProducts.matrix_classification' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'AnchorProducts.chart_classification' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "Checked 128 declarations in 13 modules. Axioms: [propext, Classical.choice, Quot.sound]",
+    "Clean build and dependency check both passed"
+  ],
+  "limits": "The 128 include non-unsafe declarations of every kind. This is a transitive axiom audit, not independent kernel replay. The published Git tree did not include this output."
+}

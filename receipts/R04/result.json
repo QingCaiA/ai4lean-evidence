@@ -1,0 +1,100 @@
+{
+  "archive": "2b8a019f7a7bf82d980f25e59a741ffd4b54cf31cd4edbe37819dbabd2b8330b",
+  "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "commit": "878d47af0d26f4d7f4029846621f3a3d39349b83",
+  "declarations": 127,
+  "dependencies": {
+    "Cli": "02dbd02bc00ec4916e99b04b2245b30200e200d0",
+    "LeanSearchClient": "25078369972d295301f5a1e53c3e5850cf6d9d4c",
+    "Qq": "fa4f7f15d97591a9cf3aa7724ba371c7fc6dda02",
+    "aesop": "5d50b08dedd7d69b3d9b3176e0d58a23af228884",
+    "batteries": "f5d04a9c4973d401c8c92500711518f7c656f034",
+    "importGraph": "e6a9f0f5ee3ccf7443a0070f92b62f8db12ae82b",
+    "mathlib": "c44e0c8ee63ca166450922a373c7409c5d26b00b",
+    "plausible": "77e08eddc486491d7b9e470926b3dbe50319451a",
+    "proofwidgets": "c4919189477c3221e6a204008998b0d724f49904"
+  },
+  "doi": "10.5281/zenodo.25112835",
+  "entries": 128,
+  "finished": "2026-12-27T09:25:55.620024+00:00",
+  "lock": "0fb2597ea5d5f156fd7b68f2dc5547fdc000d772902bf2df37bb056302fe171f",
+  "modules": 13,
+  "named_audits": 7,
+  "negative": [
+    "sorry",
+    "wrong type",
+    "additional axiom",
+    "problem80 sign change"
+  ],
+  "prior": "E1",
+  "project": "R04",
+  "receipts": {
+    "audit.log": "e894016a8145f2787fb0b70971af38d16f58aeb72b72e692afde9625bc832ed6",
+    "build.json": "f60d87a746dd1446bbecf5c0cb9431a06afff5d6fccaba021d899a95daea9d1b",
+    "claims.log": "053f8b21ab191638c631deec3393ce41320010ca026857a597ad22b7c37baa73",
+    "compile.log": "8636dd2d5c46533883d6f3f52681bf1af03a50763f1ce752db3d59bce55d6de8",
+    "finite.log": "1f5f33f876c4497d0cdaf934d13972b3616c334a92196bb197d0ff8972b5dd2a",
+    "kernel.json": "595f75da07750586d0dccc301bfedd3692d256168653d11b9750c67fcbbd801e",
+    "kernel.log": "a4054e8e1d7f205d5599acd1a8fcd76c702b289598c873373c2aa94a9d2e61cd",
+    "negative.log": "f3a8641e2a69238931b7e5249b4f5eec3587b1d23cf16acebe46f4fca948580a"
+  },
+  "skipped": 300,
+  "started": "2026-12-27T09:22:46.814764+00:00",
+  "status": "PASS",
+  "targets": {
+    "AnchorProducts.bilinear_classification": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "AnchorProducts.chart_classification": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "AnchorProducts.input_classification": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "AnchorProducts.matrix_classification": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "AnchorProducts.problem80": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "AnchorProducts.problem90": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "AnchorProducts.star_difference": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "theorems": 103,
+  "verifier": {
+    "Claim04.lean": "25c0a2b958e232e006fef9cceabae9add6b85f4897b67089e476b8c9469d0707",
+    "R04-recovered.json": "cde8bf3f0ef2dab474ad720b123a65d0a6317f4f5ae23710de2abbd9cfe2787d",
+    "Replay19.lean": "d950425d91232339425af492724c1c49bc2979c041c8c8f0ab7ebc4483035abf",
+    "Replay36.lean": "f2818ca15d5c5fd291f31a563affbb5e8cf9a18321c04ef51f2546e72bfe6a0d",
+    "build.py": "b05dc252e59d65d4b148a0eb79e79760813103015ec33b84570096d942acb6b4",
+    "milestones.json": "d04c119610f3079700600549d0194f51bfe7bacd1323d172e20bf43f1f1d14bd",
+    "prepare.py": "699ccd5818f3c60ffeced332f70ea9a2e48aa448d8d7945e4ea70691e6867f95",
+    "projects.json": "0fb2597ea5d5f156fd7b68f2dc5547fdc000d772902bf2df37bb056302fe171f",
+    "run.py": "5818ccf91aec91afc7ed34b7fbb1331b9640945edeb93ebecdbec7aea3266ca8",
+    "test_runner.py": "609da4ab9998d607395b50489151119d9a72c87959c237a1e699386bcb975946",
+    "verify_stage.py": "2967fd3999521977c20a3252b8c5464a61798cfb89a0189227f73ad3a31164c1"
+  },
+  "version": "Lean (version 4.19.0, x86_64-w64-windows-gnu, commit 6caaee842e94, Release)"
+}

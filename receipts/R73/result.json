@@ -1,0 +1,79 @@
+{
+  "archive": "46073130be04a5eb4b600c23a77694de13a5d9faee4376f84b0c57e9d1f16581",
+  "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "commit": "5bb3c7e4faf4904b1ee50567be28daf5ca408b02",
+  "declarations": 787,
+  "dependencies": {
+    "Cli": "02dbd02bc00ec4916e99b04b2245b30200e200d0",
+    "LeanSearchClient": "25078369972d295301f5a1e53c3e5850cf6d9d4c",
+    "Qq": "fa4f7f15d97591a9cf3aa7724ba371c7fc6dda02",
+    "aesop": "5d50b08dedd7d69b3d9b3176e0d58a23af228884",
+    "batteries": "f5d04a9c4973d401c8c92500711518f7c656f034",
+    "importGraph": "e6a9f0f5ee3ccf7443a0070f92b62f8db12ae82b",
+    "mathlib": "c44e0c8ee63ca166450922a373c7409c5d26b00b",
+    "plausible": "77e08eddc486491d7b9e470926b3dbe50319451a",
+    "proofwidgets": "c4919189477c3221e6a204008998b0d724f49904"
+  },
+  "doi": "10.5281/zenodo.25656486",
+  "entries": 787,
+  "finished": "2026-12-27T09:30:22.338452+00:00",
+  "lock": "0fb2597ea5d5f156fd7b68f2dc5547fdc000d772902bf2df37bb056302fe171f",
+  "modules": 39,
+  "named_audits": 115,
+  "negative": [
+    "sorry",
+    "wrong type",
+    "additional axiom"
+  ],
+  "prior": "E3",
+  "project": "R73",
+  "receipts": {
+    "audit.log": "454d66460550d13f273d02d698039c3b4096afa7cb6fa5ab56929d05f8c8418f",
+    "build.json": "55465993bf4d0811e31f0524da99d0a8cb11c97929e891ae8cd36e85023521c0",
+    "compile.log": "3c308a82fb04b8b8517b4f72973b0cc85d759bd9cbd5bbad051f52f83214a07e",
+    "kernel.json": "73db7d81662066e68e5acd3b09f1177e8e4a7d28d4acf0406a13a5ccb8daf3c1",
+    "kernel.log": "d9a5bf7f4db2bcf0aa0ed358abe86c6571b09d17a8ddb53f7a1ebcbce5b01c46",
+    "negative.log": "e6fa66f2183e62ebf668a417e893a9731d179a9ad2478801618f25f90a938252"
+  },
+  "skipped": 0,
+  "started": "2026-12-27T09:24:06.642635+00:00",
+  "status": "PASS",
+  "targets": {
+    "Pack.Reading.check_original": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Pack.general_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Pack.sharp": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "theorems": 722,
+  "verifier": {
+    "Claim04.lean": "25c0a2b958e232e006fef9cceabae9add6b85f4897b67089e476b8c9469d0707",
+    "R04-recovered.json": "cde8bf3f0ef2dab474ad720b123a65d0a6317f4f5ae23710de2abbd9cfe2787d",
+    "Replay19.lean": "d950425d91232339425af492724c1c49bc2979c041c8c8f0ab7ebc4483035abf",
+    "Replay36.lean": "f2818ca15d5c5fd291f31a563affbb5e8cf9a18321c04ef51f2546e72bfe6a0d",
+    "build.py": "b05dc252e59d65d4b148a0eb79e79760813103015ec33b84570096d942acb6b4",
+    "enroll.py": "8943fbd24f6c845c971145dd51d20af64a10fb222e298cd14660bd278540dff8",
+    "manifest.py": "8ddc43ba1274547d3765e2ee60ec40ed4bd49f3615d81aee6f6e24c859ffe626",
+    "milestones.json": "d04c119610f3079700600549d0194f51bfe7bacd1323d172e20bf43f1f1d14bd",
+    "prepare.py": "699ccd5818f3c60ffeced332f70ea9a2e48aa448d8d7945e4ea70691e6867f95",
+    "projects.json": "0fb2597ea5d5f156fd7b68f2dc5547fdc000d772902bf2df37bb056302fe171f",
+    "run.py": "5b8bbffe5f296a193ebdab7e0b14f159e02b7fbd4883d0d81ddfead271fa3ff1",
+    "test_runner.py": "609da4ab9998d607395b50489151119d9a72c87959c237a1e699386bcb975946",
+    "verify_stage.py": "2967fd3999521977c20a3252b8c5464a61798cfb89a0189227f73ad3a31164c1"
+  },
+  "version": "Lean (version 4.19.0, x86_64-w64-windows-gnu, commit 6caaee842e94, Release)"
+}

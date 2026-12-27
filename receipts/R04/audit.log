@@ -1,0 +1,24 @@
+@AnchorProducts.problem80 : ∀ {F : Type} [inst : Field F] [inst_1 : NeZero 2] (γ δ : F),
+  AnchorProducts.Assoc (γ • AnchorProducts.wedge false) (δ • AnchorProducts.metric false) ↔ δ = -γ ^ 2
+@AnchorProducts.problem90 : ∀ {F : Type} [inst : Field F] [inst_1 : NeZero 2] (γ δ : F),
+  AnchorProducts.Assoc (γ • AnchorProducts.wedge true) (δ • AnchorProducts.metric true) ↔ δ = -γ ^ 2
+@AnchorProducts.matrix_classification : ∀ {F : Type} [inst : Field F] [inst_1 : NeZero 2]
+  (A : Matrix (Fin 3) (Fin 3) F),
+  A.IsSymm →
+    A.det ≠ 0 →
+      ∀ (D : AnchorProducts.Form F),
+        (AnchorProducts.Assoc (AnchorProducts.matCross A) D ↔ D = -AnchorProducts.matForm A) ∧
+          (AnchorProducts.Cancels (AnchorProducts.matCross A) D ↔ D = -AnchorProducts.matForm A)
+@AnchorProducts.input_classification : ∀ {F : Type} [inst : Field F] [inst_1 : NeZero 2] (m : Bool) (γ δ : F),
+  AnchorProducts.InputAssoc m γ δ ↔ δ = -γ ^ 2
+@AnchorProducts.chart_classification : ∀ {F : Type} [inst : Field F] [inst_1 : NeZero 2] (m : Bool) (γ δ : F),
+  γ ≠ 0 → (AnchorProducts.ChartAssoc m γ δ ↔ δ = -γ ^ 2 ∨ Nat.card F = 3 ∧ δ = 1)
+'AnchorProducts.problem80' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AnchorProducts.problem90' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AnchorProducts.star_difference' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AnchorProducts.input_classification' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AnchorProducts.bilinear_classification' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AnchorProducts.matrix_classification' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AnchorProducts.chart_classification' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checked 128 declarations in 13 modules. Axioms: [propext, Classical.choice, Quot.sound]
+

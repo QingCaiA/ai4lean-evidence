@@ -1,0 +1,52 @@
+{
+  "archive_sha256": "2b8a019f7a7bf82d980f25e59a741ffd4b54cf31cd4edbe37819dbabd2b8330b",
+  "builder": "b05dc252e59d65d4b148a0eb79e79760813103015ec33b84570096d942acb6b4",
+  "built": "2026-12-27T09:25:16.597947+00:00",
+  "lean_sha256": "f59b0c515f65dbf96526279d77fb43152f76bdd77f5fb94f387b75139fafe68c",
+  "lock": "0fb2597ea5d5f156fd7b68f2dc5547fdc000d772902bf2df37bb056302fe171f",
+  "modules": [
+    "AnchorProducts.Basic",
+    "AnchorProducts.Algebra",
+    "AnchorProducts.Matrix",
+    "AnchorProducts.Rows",
+    "AnchorProducts.Geometry",
+    "AnchorProducts.Classification",
+    "AnchorProducts.Star",
+    "AnchorProducts.StarNorm",
+    "AnchorProducts.Scalar",
+    "AnchorProducts.ChartNecessity",
+    "AnchorProducts.ChartThree",
+    "AnchorProducts.Problems",
+    "AnchorProducts"
+  ],
+  "objects": {
+    "AnchorProducts": "decc24b91b48cbc79cfdd1ae25393d9ea51e6dd2c1f7a4ed646a9836aed43cae",
+    "AnchorProducts.Algebra": "6ee25331fd59889611e37c4eca389d355450e21cfa1e2535d5539966219bcc41",
+    "AnchorProducts.Basic": "39acaa6b393881a2c77bea2e409d4bbdb07c3b864c9246ff3ec7a675fc90f129",
+    "AnchorProducts.ChartNecessity": "d893e43ee571858c4467f5494937e76150e2510cae2140ac52c29288decd7367",
+    "AnchorProducts.ChartThree": "54b61b4d87c8336815769bd01ca9417b2d131e4339fe4013fcaae8d49dab590e",
+    "AnchorProducts.Classification": "837d53a01ea675a4832f7da0fecad92b86a7ebb2d1b5b8bdc39b49399353f701",
+    "AnchorProducts.Geometry": "3d15ab48e1445819c13253b04ff0c1a4a8e03fc78f5352999a268e4403b9363a",
+    "AnchorProducts.Matrix": "1de0c298a35bdbf08fa356a3579da1b54d54f25c8c00d50f497a69031a77c667",
+    "AnchorProducts.Problems": "023c4111a680c908d793617c9899679ad0480cc73b29303068eac1ac12ea2060",
+    "AnchorProducts.Rows": "b1e02d1509faf73d681e82930e9d19751288485caeffa30a4fb3630391acada2",
+    "AnchorProducts.Scalar": "a4c9280dbd6258877b0ae2bdc69151d6370425d6f822ea29e995e27c68129d31",
+    "AnchorProducts.Star": "3d60ec5782e3c2292b8042a1c4f42b0a09cd9d03b5bfae56e81f0ba70d3586fc",
+    "AnchorProducts.StarNorm": "4d2f068c02edef8e93b3fe9cbedd120f00ffa6683c9b07cd40ce0b2efa5d7b85",
+    "Audit": "0f36b4af9d77821c6f55465dbffd7962aba99007b2d4438b072c19d4f32e34bf"
+  },
+  "pins": {
+    "Cli": "02dbd02bc00ec4916e99b04b2245b30200e200d0",
+    "LeanSearchClient": "25078369972d295301f5a1e53c3e5850cf6d9d4c",
+    "Qq": "fa4f7f15d97591a9cf3aa7724ba371c7fc6dda02",
+    "aesop": "5d50b08dedd7d69b3d9b3176e0d58a23af228884",
+    "batteries": "f5d04a9c4973d401c8c92500711518f7c656f034",
+    "importGraph": "e6a9f0f5ee3ccf7443a0070f92b62f8db12ae82b",
+    "mathlib": "c44e0c8ee63ca166450922a373c7409c5d26b00b",
+    "plausible": "77e08eddc486491d7b9e470926b3dbe50319451a",
+    "proofwidgets": "c4919189477c3221e6a204008998b0d724f49904"
+  },
+  "project": "R04",
+  "start": "2026-12-27T09:22:46.814764+00:00",
+  "version": "Lean (version 4.19.0, x86_64-w64-windows-gnu, commit 6caaee842e94, Release)"
+}

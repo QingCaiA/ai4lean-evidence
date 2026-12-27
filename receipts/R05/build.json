@@ -1,0 +1,37 @@
+{
+  "archive_sha256": "1d375dd709c146bbafd0cedadf2903b7700973a0f4e72a33966fbb3ed294aab3",
+  "builder": "b05dc252e59d65d4b148a0eb79e79760813103015ec33b84570096d942acb6b4",
+  "built": "2026-12-27T09:20:24.131098+00:00",
+  "lean_sha256": "f567cc855e5f8006f65076bc813711d581edbae54f1d1d138462e7114351b532",
+  "lock": "0fb2597ea5d5f156fd7b68f2dc5547fdc000d772902bf2df37bb056302fe171f",
+  "modules": [
+    "Decoder",
+    "Join",
+    "Slots",
+    "Certificates",
+    "Extend",
+    "Relabel",
+    "Lower",
+    "Sound",
+    "Coverage",
+    "GallaiSix",
+    "Audit"
+  ],
+  "objects": {
+    "Audit": "4382a0fbc01f36eb0c3383f12fdcb09c72a8156aec2c6bce7b4e76001c1659b5",
+    "Certificates": "375ab71aba7cb64baf7b5cb6c858c65176f73e06a9483ac206585b8569c1a1bd",
+    "Coverage": "64c1f09efb6e4578d3ced909a4ef774e055a187b1af854bb128a63db3a260616",
+    "Decoder": "f6930ab206ff45ab8a59ecefc0f959ddbf7db8acc8eca7889c313b2428a9ceb0",
+    "Extend": "897a0943a9b1e217bf90e03653fa4eccc5d24d5c078420dd67ef42188bc8e92b",
+    "GallaiSix": "f12f6f9372bca71e25d4a1ad4f4be5d4613768057be44f1f164068ffaba60ec6",
+    "Join": "c2239fdc6acc0df6e6be08c36b91402b3922f47834c3e0a9fa94ef63f3d4227c",
+    "Lower": "c5b9e0ffb9a7fe385d9f525e55619ea6c2d9c692a087eeb2a9617064778c01f0",
+    "Relabel": "862a3ca61537ffbbbdaae9fcb7a19ea72cd4ca4cbaf454dfbf129a43c67209e2",
+    "Slots": "5d49fd8ab0994eba07ca72031fa150055d36db8373beb5b39331459145d26a62",
+    "Sound": "6c5a5181f66f07227f7b7545ece075fc7403f5738b1701a5591a6dce82c29a9f"
+  },
+  "pins": {},
+  "project": "R05",
+  "start": "2026-12-27T09:18:24.779294+00:00",
+  "version": "Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)"
+}

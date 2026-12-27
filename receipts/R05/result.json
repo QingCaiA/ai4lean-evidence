@@ -1,0 +1,61 @@
+{
+  "archive": "1d375dd709c146bbafd0cedadf2903b7700973a0f4e72a33966fbb3ed294aab3",
+  "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "commit": "8c5bc2e6ea3e9b0156768c5742e99b9ceda9fa64",
+  "declarations": 2181,
+  "dependencies": {},
+  "doi": "10.5281/zenodo.25112845",
+  "entries": 2181,
+  "finished": "2026-12-27T09:22:53.997822+00:00",
+  "lock": "0fb2597ea5d5f156fd7b68f2dc5547fdc000d772902bf2df37bb056302fe171f",
+  "modules": 11,
+  "named_audits": 18,
+  "negative": [
+    "sorry",
+    "wrong type",
+    "additional axiom"
+  ],
+  "prior": "E3",
+  "project": "R05",
+  "receipts": {
+    "audit.log": "6b94d560f7ec723446afdafce0a005c243f5d78adb5b08772a99786587452ff5",
+    "build.json": "824a8cea04fa2e0d57ef198be9705755a4ee5882199ad50468739147e2b332d5",
+    "compile.log": "0e949a73b7d524411d7f5045fe21e6726f59a3facc6e51daf43e64c41acbb838",
+    "kernel.json": "7fbd502eb60cfa01a9a89b553723b05a9a4b69de6a429c2892ec9f9f462a81cf",
+    "kernel.log": "79b133bef0a049b69952172b4e6ad2b55ed7a0477cfa41914fbc4dd4a2044b62",
+    "negative.log": "0216f805911f08b8b7d49ca39881bd04f640ee4968ccc864f19a7752e2255b07"
+  },
+  "skipped": 5,
+  "started": "2026-12-27T09:18:24.779294+00:00",
+  "status": "PASS",
+  "targets": {
+    "Gallai.AuditSize.checkedSlots": [],
+    "Gallai.gSix": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Gallai.tableChecked": [],
+    "Specification.exactThreshold": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "theorems": 2131,
+  "verifier": {
+    "Claim04.lean": "25c0a2b958e232e006fef9cceabae9add6b85f4897b67089e476b8c9469d0707",
+    "R04-recovered.json": "cde8bf3f0ef2dab474ad720b123a65d0a6317f4f5ae23710de2abbd9cfe2787d",
+    "Replay19.lean": "d950425d91232339425af492724c1c49bc2979c041c8c8f0ab7ebc4483035abf",
+    "Replay36.lean": "f2818ca15d5c5fd291f31a563affbb5e8cf9a18321c04ef51f2546e72bfe6a0d",
+    "build.py": "b05dc252e59d65d4b148a0eb79e79760813103015ec33b84570096d942acb6b4",
+    "projects.json": "0fb2597ea5d5f156fd7b68f2dc5547fdc000d772902bf2df37bb056302fe171f",
+    "run.py": "047e69a8cd7b456d0bf93d656e3ad465b9942254b31fcfd9855af1758a44f50f",
+    "verify_stage.py": "2967fd3999521977c20a3252b8c5464a61798cfb89a0189227f73ad3a31164c1"
+  },
+  "version": "Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)"
+}

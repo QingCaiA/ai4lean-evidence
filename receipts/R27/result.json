@@ -1,0 +1,80 @@
+{
+  "archive": "a4fc590a69708600c02c80265d4c468c73a40551d19fa9f75790c51369bc1a8f",
+  "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "commit": "f1f600d2068642ab07b578e3c26c176befe33749",
+  "declarations": 563,
+  "dependencies": {
+    "Cli": "02dbd02bc00ec4916e99b04b2245b30200e200d0",
+    "LeanSearchClient": "25078369972d295301f5a1e53c3e5850cf6d9d4c",
+    "Qq": "fa4f7f15d97591a9cf3aa7724ba371c7fc6dda02",
+    "aesop": "5d50b08dedd7d69b3d9b3176e0d58a23af228884",
+    "batteries": "f5d04a9c4973d401c8c92500711518f7c656f034",
+    "importGraph": "e6a9f0f5ee3ccf7443a0070f92b62f8db12ae82b",
+    "mathlib": "c44e0c8ee63ca166450922a373c7409c5d26b00b",
+    "plausible": "77e08eddc486491d7b9e470926b3dbe50319451a",
+    "proofwidgets": "c4919189477c3221e6a204008998b0d724f49904"
+  },
+  "doi": "10.5281/zenodo.25124858",
+  "entries": 563,
+  "finished": "2026-12-27T09:24:39.266123+00:00",
+  "lock": "0fb2597ea5d5f156fd7b68f2dc5547fdc000d772902bf2df37bb056302fe171f",
+  "modules": 28,
+  "named_audits": 150,
+  "negative": [
+    "sorry",
+    "wrong type",
+    "additional axiom"
+  ],
+  "prior": "E3",
+  "project": "R27",
+  "receipts": {
+    "audit.log": "808770966162c5a84669ef7db25c4d039777e6cafb3d806453a544656403f8d3",
+    "build.json": "221efe9c3bf48b6d3c8881e3bb83debe78d4bf195681f4f8e9cc087c5527978c",
+    "compile.log": "2165d111e960f5769484de8b6415fdf0c5d2599d519b00f2f0fc6931f36443f3",
+    "kernel.json": "52def4da505d035a12c9f395741020f16d4b8e771e58144bb05cdcb9916dbd63",
+    "kernel.log": "0d6926d5e9fa215b7ed59fff02fc1f64303590724d1ad221cde99f9c9f92f655",
+    "negative.log": "e6fa66f2183e62ebf668a417e893a9731d179a9ad2478801618f25f90a938252"
+  },
+  "skipped": 0,
+  "started": "2026-12-27T09:19:51.155033+00:00",
+  "status": "PASS",
+  "targets": {
+    "Rainbow.cyclic_upper": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Rainbow.pseudoforest_lower": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Rainbow.square_lower": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Rainbow.upper": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "theorems": 447,
+  "verifier": {
+    "Claim04.lean": "25c0a2b958e232e006fef9cceabae9add6b85f4897b67089e476b8c9469d0707",
+    "R04-recovered.json": "cde8bf3f0ef2dab474ad720b123a65d0a6317f4f5ae23710de2abbd9cfe2787d",
+    "Replay19.lean": "d950425d91232339425af492724c1c49bc2979c041c8c8f0ab7ebc4483035abf",
+    "Replay36.lean": "f2818ca15d5c5fd291f31a563affbb5e8cf9a18321c04ef51f2546e72bfe6a0d",
+    "build.py": "b05dc252e59d65d4b148a0eb79e79760813103015ec33b84570096d942acb6b4",
+    "prepare.py": "699ccd5818f3c60ffeced332f70ea9a2e48aa448d8d7945e4ea70691e6867f95",
+    "projects.json": "0fb2597ea5d5f156fd7b68f2dc5547fdc000d772902bf2df37bb056302fe171f",
+    "run.py": "5818ccf91aec91afc7ed34b7fbb1331b9640945edeb93ebecdbec7aea3266ca8",
+    "verify_stage.py": "2967fd3999521977c20a3252b8c5464a61798cfb89a0189227f73ad3a31164c1"
+  },
+  "version": "Lean (version 4.19.0, x86_64-w64-windows-gnu, commit 6caaee842e94, Release)"
+}
