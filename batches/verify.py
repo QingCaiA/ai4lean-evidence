@@ -136,8 +136,13 @@ def verify(key,files,wd,output,cache,packages,exe,jobs):
     objects=compile_all(src,files,lean,env,cache,output,jobs,identity)
     check_module_set(cfg,objects)
     def replay(names):
-        return json.loads(run([lean,*FLAGS,'--run',adapter,*sorted(names)],src,env,output/'replay.log'))
+        ordered=list(TopologicalSorter(graph(files)[0]).static_order()) if key=='Lotto' else sorted(names)
+        raw=run([lean,*FLAGS,'--run',adapter,*ordered],src,env,output/'replay.log')
+        return json.loads(raw)
     result=replay(objects)
+    if key=='Lotto':
+        require(result['theorems']==347 and result['repeated_names']==['Lotto.bound.eq_1']
+                and result['theorems']+result['identical_repeats']==348,'Lotto theorem count drift')
     if cfg['supplement']:
         primary=replay(set(objects)-{module(n) for n in cfg['supplement']})
         result['primary_counts']=[primary[k] for k in ('modules','declarations','theorems')]

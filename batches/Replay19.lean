@@ -80,10 +80,25 @@ def main (args : List String) : IO Unit := do
     if base.contains n then throw <| IO.userError s!"already in base: {n}"
     for ref in ci.getUsedConstantsAsSet do
       if skipped.contains ref then throw <| IO.userError s!"{n} references skipped {ref}"
-  let checked ← Environment.replay decls base
+  let mut checked := base
+  if modules.contains `Lotto then
+    -- Private auxiliaries may have the same normalized elaborator name
+    -- across modules. Retain the kernel environment, resetting only
+    -- elaborator bookkeeping after each topologically ordered module.
+    for m in modules do
+      let (md, _) ← readModuleData (localObject m)
+      let mut part : Std.HashMap Name ConstantInfo := {}
+      for ci in md.constants do
+        if ci.isUnsafe || ci.isPartial then continue
+        if (checked.toKernelEnv.find? ci.name).isSome then continue
+        part := part.insert ci.name ci
+      let next ← Environment.replay part checked
+      checked := Environment.ofKernelEnv next.toKernelEnv
+  else
+    checked ← Environment.replay decls base
   let names := decls.keys
   for n in names do
-    unless checked.contains n do throw <| IO.userError s!"missing after replay: {n}"
+    unless (checked.toKernelEnv.find? n).isSome do throw <| IO.userError s!"missing after replay: {n}"
   -- A shared visited set avoids rescanning the external imports for each root.
   let audit : CollectAxioms.M Unit := names.forM CollectAxioms.collect
   let (_, report) := (audit.run checked).run {}
