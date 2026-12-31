@@ -1,14 +1,19 @@
-# AI4Lean Evidence · 五项验证试点
+# AI4Lean Evidence
 
-[五项云端证据永久归档](https://doi.org/10.5281/zenodo.25683495) · [GitHub Release](https://github.com/QingCaiA/ai4lean-evidence/releases/tag/v1.0.0) · [第六阶段分批验证说明](batches/README.md) · [分批运行记录](https://github.com/QingCaiA/ai4lean-evidence/actions/workflows/replay.yml)
+AI4Lean Evidence 保存公开数学项目中指定 Lean 模块的复验记录。每次复验针对特定的源码版本和目标声明。核对一项结果时，需要同时查看命题范围、输入版本和该次运行的日志。
 
-五项试点下方的表格保留本地验收时的等级。第六阶段只对既有公开版本的指定 Lean 模块逐批复验。队列包含候选版本，通过状态以相应提交的运行回执为准。
+| 核对内容 | 资料 |
+| --- | --- |
+| 检查了哪些命题 | [命题与适用范围](CLAIMS.md) · [输入版本及源码清单](projects.json) |
+| 试点记录与复验程序 | [本地试点记录](pilots.csv) · [审计入口](run.py) · [CI 配置](.github/workflows/evidence.yml) · [GitHub Actions](https://github.com/QingCaiA/ai4lean-evidence/actions/workflows/evidence.yml) |
+| 后续批次运行情况 | [分批验证说明](batches/README.md) · [分批运行记录](https://github.com/QingCaiA/ai4lean-evidence/actions/workflows/replay.yml) |
+| 五项试点的证据归档 | [Zenodo 证据归档](https://doi.org/10.5281/zenodo.25683495) · [GitHub Release](https://github.com/QingCaiA/ai4lean-evidence/releases/tag/v1.0.0) |
 
-[命题与适用范围](CLAIMS.md)　·　[输入版本及源码清单](projects.json)　·　[审计入口](run.py)　·　[CI 配置](.github/workflows/evidence.yml)
+## 五项试点与后续复验
 
-[查看 GitHub Actions](https://github.com/QingCaiA/ai4lean-evidence/actions/workflows/evidence.yml) · [本地试点记录](pilots.csv)
+下文的试点表格保留五项试点在本地验收时的等级。第六阶段分批复验只覆盖既有公开版本中的指定模块。队列中包括候选版本，是否通过以对应提交的运行记录为准。
 
-本目录的等级和时间是本地试点的历史记录。对外分发时，十份日志里调用重放器的本机目录统一替换为 <PROJECT>/，相应回执和摘要随之更新。编译输出与五份输入 ZIP 未改动。R04、R05、R12、R27 的原研究许可说明取自对应 Zenodo 归档，见 inputs 下同名子目录；R73 自带许可。local.ps1 只适用于原机目录布局，其他环境请使用下方 Python 入口。
+本目录的等级和时间是本地试点的历史记录。对外分发时，十份日志里调用重放器的本机目录统一替换为 `<PROJECT>/`，相应回执和摘要随之更新。编译输出与五份输入 ZIP 未改动。R04、R05、R12、R27 的原研究许可说明取自对应 Zenodo 归档，见 inputs 下同名子目录；R73 自带许可。local.ps1 只适用于原机目录布局，其他环境请使用下方 Python 入口。
 
 本工具只用 Python 标准库管理不同 Lean 版本的验证。五个输入包保留原字节，所有补验产生新的记录。每次正式复跑都新建工程目录，拒绝预置的项目编译对象。结果需要核对版本、源码摘要、编译退出码、具名目标、公理白名单和内核重放，且必须拒绝预设错误。仅在信任源码和依赖时执行；独立目录不能替代操作系统沙箱。
 
